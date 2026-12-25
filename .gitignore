@@ -7,3 +7,4 @@ upload_endpoints.txt
 /__pycache__
 songs/*
 !songs/
+.DS_Store

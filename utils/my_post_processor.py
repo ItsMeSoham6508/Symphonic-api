@@ -1,7 +1,5 @@
 from pathlib import Path
-import uuid
 from yt_dlp.postprocessor import PostProcessor
-import json
 import os
 
 
