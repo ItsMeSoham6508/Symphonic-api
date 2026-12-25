@@ -1,0 +1,8 @@
+main.py
+testing*.*
+upload_endpoints.txt
+/.VSCodeCounter
+/.vscode
+/*/__pycache__
+songs/*
+!songs/
