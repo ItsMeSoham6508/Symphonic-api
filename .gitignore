@@ -4,5 +4,6 @@ upload_endpoints.txt
 /.VSCodeCounter
 /.vscode
 /*/__pycache__
+/__pycache__
 songs/*
 !songs/
