@@ -8,3 +8,4 @@ upload_endpoints.txt
 songs/*
 !songs/
 .DS_Store
+/docker-compose.yml

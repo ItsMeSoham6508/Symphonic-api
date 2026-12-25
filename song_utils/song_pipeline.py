@@ -130,4 +130,3 @@ class SongPipeline:
         else:
             for job in failed:
                 print(job)
-        

@@ -2,44 +2,41 @@ from pathlib import Path
 from typing import List
 import uuid
 import mutagen as mt
-from fastapi import FastAPI, UploadFile
+from fastapi import FastAPI, UploadFile, APIRouter
 from utils import Logger
 from utils import writeb_to_file
 
-def setup_upload_endpoints(app: FastAPI) -> FastAPI:
-    base_url = "/api/upload"
+router = APIRouter()
 
-    @app.post(f'{base_url}/upload-single')
-    async def upload_single_file(file: UploadFile):
-        logger = Logger("upload_endpoints.txt")
+@router.post('/upload-single')
+async def upload_single_file(file: UploadFile):
+    logger = Logger("upload_endpoints.txt")
 
-        if not validate_file(file=file):
-            return {"data": "literally not real"}
+    if not validate_file(file=file):
+        return {"data": "literally not real"}
 
-        else:
-            Path.mkdir(Path("songs") / file.filename.split(".")[0], exist_ok=True)
-            filepath = Path("songs") / file.filename.split(".")[0] / file.filename
+    else:
+        Path.mkdir(Path("songs") / file.filename.split(".")[0], exist_ok=True)
+        filepath = Path("songs") / file.filename.split(".")[0] / file.filename
 
-            if filepath.exists():
-                logger.info(msg=f"{filepath} already exists. From: {__name__}")
-                return {"data": "this already exists"}
+        if filepath.exists():
+            logger.info(msg=f"{filepath} already exists. From: {__name__}")
+            return {"data": "this already exists"}
 
-            content = await file.read()
-            if content is not None:
-                writeb_to_file(path=filepath, content=content)
+        content = await file.read()
+        if content is not None:
+            writeb_to_file(path=filepath, content=content)
 
-            return {"filename": file.filename}
+        return {"filename": file.filename}
 
-    @app.post(f'{base_url}/upload-multiple')
-    async def upload_multiple_file(files: List[UploadFile]):
-        result = {}
-        for file in files:
-            res = await upload_single_file(file=file)
-            result = {**result, f'{uuid.uuid4()}': {**res}}
+@router.post('/upload-multiple')
+async def upload_multiple_file(files: List[UploadFile]):
+    result = {}
+    for file in files:
+        res = await upload_single_file(file=file)
+        result = {**result, f'{uuid.uuid4()}': {**res}}
 
-        return result
-
-    return app
+    return result
 
 # @PendingDeprecationWarning("this shit is f*****g garbage")
 # def _transcribe_audio(file: str):
