@@ -1,7 +1,7 @@
 
 from typing import Annotated
 from fastapi import APIRouter, Depends
-from database import SessionLocal
+from db.database import SessionLocal
 from sqlalchemy.orm import Session
 from services import (
     PlaylistBase,

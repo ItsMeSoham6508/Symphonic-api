@@ -1,5 +1,5 @@
 from sqlalchemy import String, Integer, ForeignKey, Column, Table
-from database import Base
+from db.database import Base
 from sqlalchemy.orm import relationship
 
 class PlaylistSongTenancies(Base):
@@ -8,12 +8,11 @@ class PlaylistSongTenancies(Base):
     song_id = Column(Integer, ForeignKey("songs.id", ondelete="CASCADE"), primary_key=True)
     playlist_id = Column(Integer, ForeignKey("playlists.id", ondelete="CASCADE"), primary_key=True)
 
-# playlist_song_tenancy = Table(
-#     'playlist_song_tenancy', 
-#     Base.metadata, 
-#     Column('song_id', Integer, ForeignKey("songs.id")),
-#     Column('playlist_id', Integer, ForeignKey("playlists.id"))
-# )
+    def to_json(self):
+        return {
+            "song_id": self.song_id,
+            "playlist_id": self.playlist_id
+        }
 
 class Playlists(Base):
     __tablename__ = "playlists"

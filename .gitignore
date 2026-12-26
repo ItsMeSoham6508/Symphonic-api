@@ -12,3 +12,4 @@ songs/*
 /docker-compose.yml
 /.vscode
 .vscode
+.env

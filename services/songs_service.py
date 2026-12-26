@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
-from models import PlaylistSongTenancies, Playlists, Songs
+from db.models import PlaylistSongTenancies, Playlists, Songs
 from services.services_classes import (
     AppService, 
     PlaylistBase, 
