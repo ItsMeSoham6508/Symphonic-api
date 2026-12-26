@@ -395,3 +395,215 @@ new_path: supposedly: None
 [LOG: DEBUG]
 The new song: <models.Songs object at 0x1134be1b0>
 
+[12-26-2026: 05:26:52 PM]
+[LOG: INFO]
+new_path: supposedly: songs/YwUQ_5iV9pY/Kendrick Lamar - wacced out murals (Official Audio).mp3
+
+[12-26-2026: 05:26:52 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'YwUQ_5iV9pY', 'title': 'Kendrick Lamar - wacced out murals (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=YwUQ_5iV9pY', 'album': 'Kendrick Lamar - wacced out murals (Official Audio)', 'year': '2024', 'duration_secs': 317}
+
+[12-26-2026: 05:26:52 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:26:52 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11c1fb4d0>
+
+[12-26-2026: 05:27:03 PM]
+[LOG: INFO]
+lyrics written to squabble up
+
+[12-26-2026: 05:27:03 PM]
+[LOG: INFO]
+new_path: supposedly: songs/fuV4yQWdn_4/squabble up.mp3
+
+[12-26-2026: 05:27:03 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'fuV4yQWdn_4', 'title': 'squabble up', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=fuV4yQWdn_4', 'album': 'squabble up', 'year': '2024', 'duration_secs': 166}
+
+[12-26-2026: 05:27:03 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/fuV4yQWdn_4/lyrics.lrc
+
+[12-26-2026: 05:27:03 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11c7f5d00>
+
+[12-26-2026: 05:27:17 PM]
+[LOG: INFO]
+lyrics written to Kendrick Lamar, SZA - luther
+
+[12-26-2026: 05:27:17 PM]
+[LOG: INFO]
+new_path: supposedly: songs/sNY_2TEmzho/Kendrick Lamar, SZA - luther.mp3
+
+[12-26-2026: 05:27:17 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'sNY_2TEmzho', 'title': 'Kendrick Lamar, SZA - luther', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=sNY_2TEmzho', 'album': 'Kendrick Lamar, SZA - luther', 'year': '2025', 'duration_secs': 311}
+
+[12-26-2026: 05:27:17 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/sNY_2TEmzho/lyrics.lrc
+
+[12-26-2026: 05:27:17 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d199370>
+
+[12-26-2026: 05:27:33 PM]
+[LOG: INFO]
+new_path: supposedly: songs/wiALRpD0Ztg/Kendrick Lamar - man at the garden (Official Audio).mp3
+
+[12-26-2026: 05:27:33 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'wiALRpD0Ztg', 'title': 'Kendrick Lamar - man at the garden (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=wiALRpD0Ztg', 'album': 'Kendrick Lamar - man at the garden (Official Audio)', 'year': '2024', 'duration_secs': 233}
+
+[12-26-2026: 05:27:33 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:27:33 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d1ddf40>
+
+[12-26-2026: 05:27:44 PM]
+[LOG: INFO]
+new_path: supposedly: songs/9PumlOWjXMM/Kendrick Lamar - hey now (Official Audio).mp3
+
+[12-26-2026: 05:27:44 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '9PumlOWjXMM', 'title': 'Kendrick Lamar - hey now (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=9PumlOWjXMM', 'album': 'Kendrick Lamar - hey now (Official Audio)', 'year': '2024', 'duration_secs': 218}
+
+[12-26-2026: 05:27:44 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:27:44 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11c19ab10>
+
+[12-26-2026: 05:27:59 PM]
+[LOG: INFO]
+new_path: supposedly: songs/Ek7UvQPCQnE/Kendrick Lamar - reincarnated (Official Audio).mp3
+
+[12-26-2026: 05:27:59 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'Ek7UvQPCQnE', 'title': 'Kendrick Lamar - reincarnated (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=Ek7UvQPCQnE', 'album': 'Kendrick Lamar - reincarnated (Official Audio)', 'year': '2024', 'duration_secs': 276}
+
+[12-26-2026: 05:27:59 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:27:59 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d0b2900>
+
+[12-26-2026: 05:28:13 PM]
+[LOG: INFO]
+lyrics written to Kendrick Lamar - tv off (Official Audio)
+
+[12-26-2026: 05:28:13 PM]
+[LOG: INFO]
+new_path: supposedly: songs/U8F5G5wR1mk/Kendrick Lamar - tv off (Official Audio).mp3
+
+[12-26-2026: 05:28:13 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'U8F5G5wR1mk', 'title': 'Kendrick Lamar - tv off (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=U8F5G5wR1mk', 'album': 'Kendrick Lamar - tv off (Official Audio)', 'year': '2024', 'duration_secs': 221}
+
+[12-26-2026: 05:28:13 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/U8F5G5wR1mk/lyrics.lrc
+
+[12-26-2026: 05:28:13 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d2eac60>
+
+[12-26-2026: 05:28:24 PM]
+[LOG: INFO]
+new_path: supposedly: songs/c7y2ziOBA1s/Kendrick Lamar - dodger blue (Official Audio).mp3
+
+[12-26-2026: 05:28:24 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'c7y2ziOBA1s', 'title': 'Kendrick Lamar - dodger blue (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=c7y2ziOBA1s', 'album': 'Kendrick Lamar - dodger blue (Official Audio)', 'year': '2024', 'duration_secs': 131}
+
+[12-26-2026: 05:28:24 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:28:24 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d137f50>
+
+[12-26-2026: 05:28:38 PM]
+[LOG: INFO]
+lyrics written to Kendrick Lamar - peekaboo (Official Audio)
+
+[12-26-2026: 05:28:38 PM]
+[LOG: INFO]
+new_path: supposedly: songs/cbHkzwa0QmM/Kendrick Lamar - peekaboo (Official Audio).mp3
+
+[12-26-2026: 05:28:38 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'cbHkzwa0QmM', 'title': 'Kendrick Lamar - peekaboo (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=cbHkzwa0QmM', 'album': 'Kendrick Lamar - peekaboo (Official Audio)', 'year': '2024', 'duration_secs': 156}
+
+[12-26-2026: 05:28:38 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/cbHkzwa0QmM/lyrics.lrc
+
+[12-26-2026: 05:28:38 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11c7d7170>
+
+[12-26-2026: 05:28:53 PM]
+[LOG: INFO]
+lyrics written to Kendrick Lamar - heart pt. 6 (Official Audio)
+
+[12-26-2026: 05:28:53 PM]
+[LOG: INFO]
+new_path: supposedly: songs/m-PO1_fzxVM/Kendrick Lamar - heart pt. 6 (Official Audio).mp3
+
+[12-26-2026: 05:28:53 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'm-PO1_fzxVM', 'title': 'Kendrick Lamar - heart pt. 6 (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=m-PO1_fzxVM', 'album': 'Kendrick Lamar - heart pt. 6 (Official Audio)', 'year': '2024', 'duration_secs': 293}
+
+[12-26-2026: 05:28:53 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/m-PO1_fzxVM/lyrics.lrc
+
+[12-26-2026: 05:28:53 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d200f20>
+
+[12-26-2026: 05:29:05 PM]
+[LOG: INFO]
+new_path: supposedly: songs/8sfLudpdZPU/Kendrick Lamar - gnx (Official Audio).mp3
+
+[12-26-2026: 05:29:05 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '8sfLudpdZPU', 'title': 'Kendrick Lamar - gnx (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=8sfLudpdZPU', 'album': 'Kendrick Lamar - gnx (Official Audio)', 'year': '2024', 'duration_secs': 194}
+
+[12-26-2026: 05:29:05 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:29:05 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d194b30>
+
+[12-26-2026: 05:29:18 PM]
+[LOG: INFO]
+new_path: supposedly: songs/G5YwhjCywvw/Kendrick Lamar - gloria (Official Audio).mp3
+
+[12-26-2026: 05:29:18 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'G5YwhjCywvw', 'title': 'Kendrick Lamar - gloria (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=G5YwhjCywvw', 'album': 'Kendrick Lamar - gloria (Official Audio)', 'year': '2024', 'duration_secs': 288}
+
+[12-26-2026: 05:29:18 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 05:29:18 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11d2eb170>
+

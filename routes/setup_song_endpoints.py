@@ -1,6 +1,9 @@
 from pathlib import Path
-from fastapi import APIRouter, FastAPI
+from fastapi import APIRouter
 from fastapi.responses import FileResponse
+
+from db.database import SessionLocal
+from services.songs_service import SongsService
 
 router = APIRouter()
 
@@ -35,4 +38,26 @@ async def stream_song(song_title: str):
         media_type=media_types.get(correct.suffix.lower()),
         filename=correct.name
     )
-    
+
+
+@router.get('/test')
+async def stream_song_id(song_id: int):
+    db = SessionLocal()
+    result = SongsService(db).get_song_by_id(song_id=song_id)
+    if result is None:
+        return {"data": "No song of this id exists"}
+
+    song_path = Path(result.song_file_path)
+
+    media_types = {
+        ".mp3": "audio/mpeg",
+        ".wav": "audio/wav",
+        ".m4a": "audio/mp4",
+        ".ogg": "audio/ogg",
+    }
+
+    return FileResponse(
+        path=song_path,
+        media_type=media_types.get(song_path.suffix.lower()),
+        filename=song_path.name
+    )

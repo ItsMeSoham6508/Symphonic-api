@@ -92,6 +92,7 @@ class SongsService(AppService):
             song.song_file_path = update_song.song_file_path
             song.lyrics_file_path = update_song.lyrics_file_path
             self.db.commit()
+            # self.db.refresh(song)
             return song
         return None
 

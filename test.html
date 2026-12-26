@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Page Title</title>
+</head>
+
+<script>
+
+
+    async function getSongs() {
+        const result = await fetch('http://127.0.0.1:8000/api/songs-manager/songs')
+        
+        if (result.ok) {
+            const data = await result.json()
+            console.log(data)
+            const songsListP = document.getElementById('songs-list')
+            data.data.forEach(element => {
+                console.log(element)
+                songsListP.innerText += element.title + ", " + element.id + '\n'
+            });
+        }
+    }
+
+    function putSong() {
+        const audioBox = document.getElementById('audio-shi')
+        const audioBoxValue = document.getElementById('songid').value
+        console.log("http://127.0.0.1:8000/api/songs/test?song_id=" + audioBoxValue)
+        audioBox.src = "http://127.0.0.1:8000/api/songs/test?song_id=" + audioBoxValue
+    }
+</script>
+
+<body>
+    <p id="songs-list"></p>
+    <audio id="audio-shi" src="http://127.0.0.1:8000/api/songs/test?song_id=9" type="audio/mp3" controls></audio>
+    <button onclick="getSongs()">Get Songs</button>
+    <form onsubmit="return false">
+        <label for="songid">Id:</label>
+        <input type="number" id="songid" name="songid" />
+        <input type="submit" onclick="putSong()" />
+    </form>
+</body>
+
+</html>
