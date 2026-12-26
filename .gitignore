@@ -10,3 +10,5 @@ songs/*
 !songs/
 .DS_Store
 /docker-compose.yml
+/.vscode
+.vscode
