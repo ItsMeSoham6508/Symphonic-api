@@ -5,7 +5,6 @@ from song_utils.song_downloader import SongDownloader
 from song_utils.song_queue import SongQueue, SongTask, SongTaskState
 from utils.util import write_to_file
 
-
 class SongPipeline:
     def __init__(self, song_downloader: SongDownloader, song_queue: SongQueue):
         self.song_downloader: SongDownloader = song_downloader
@@ -18,6 +17,7 @@ class SongPipeline:
             self.song_queue.add_song(url=url)
         self.song_queue.remove()
 
+    # This method consolidates the song metadata and lyrics but not the new file path
     async def run(self):
         while not self.song_queue.is_empty():
             task: SongTask = self.song_queue.peek()
@@ -30,10 +30,10 @@ class SongPipeline:
 
             task.state = SongTaskState.IN_PROGRESS
 
-            metadata_task = asyncio.create_task(self.metadata_job(song_task=task))
+            # metadata_task = asyncio.create_task(self.metadata_job(song_task=task))
             download_task = asyncio.create_task(self.download_job(song_task=task))
 
-            metadata_task_result = await metadata_task
+            # metadata_task_result = await metadata_task
             download_task_result = await download_task
 
             if not download_task_result:
@@ -100,6 +100,7 @@ class SongPipeline:
 
     def _download_job(self, song_task: SongTask):
         success = self.song_downloader.download_song(url=song_task.url)
+        # result = self.song_downloader.get_song_info(url=song_task.url, download=True)
         return success
 
     def summarize_final_job_queue(self) -> None:

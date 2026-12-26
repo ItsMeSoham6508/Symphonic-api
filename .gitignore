@@ -2,9 +2,10 @@ main.py
 testing*.*
 upload_endpoints.txt
 /.VSCodeCounter
-/.vscode
+/.VSCodeCounter
 /*/__pycache__
 /__pycache__
+**/__pycache__/
 songs/*
 !songs/
 .DS_Store

@@ -1,8 +1,5 @@
 from yt_dlp import YoutubeDL
 import requests
-from utils.my_post_processor import MyPostProcessor
-from yt_dlp.postprocessor import EmbedThumbnailPP
-
 from song_utils.song_queue import SongTask
 
 class SongDownloader:
@@ -19,11 +16,9 @@ class SongDownloader:
                 'home': self.output_dir
             },
             'writethumbnail': True,
+            # 'cookiesfrombrowser': ('firefox',)
         }
-
         self.ydl = YoutubeDL(self.opts)
-        self.ydl.add_post_processor(MyPostProcessor(output_dir), when='after_video')
-        self.ydl.add_post_processor(EmbedThumbnailPP())
 
     def download_song(self, url: str) -> bool:
         try:
@@ -31,7 +26,6 @@ class SongDownloader:
         except Exception as err:
             print(err)
             return False
-
         return True
 
     def get_playlist_info(self, url: str) -> dict:
@@ -78,9 +72,9 @@ class SongDownloader:
                 return True
         return False
 
-    def get_song_info(self, url: str) -> dict:
+    def get_song_info(self, url: str, download: bool = False) -> dict | None:
         try:
-            information = self.ydl.extract_info(url=url, download=False)
+            information = self.ydl.extract_info(url=url, download=download)
             print("something is happening")
             formats = [i["audio_ext"] for i in information["formats"]]
             for x in range(0, formats.count('none')):

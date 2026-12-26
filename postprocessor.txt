@@ -1,0 +1,265 @@
+[01-01-1900: 12:00:00 AM]
+[LOG: ERROR]
+Error: 'filepath'
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Supposed webpage_url: https://www.youtube.com/watch?v=oC0BS7BVTvY
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: ERROR]
+Error: name 'SongDownloader' is not defined
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=MRkOSkBbjSw, gathered info: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=YwUQ_5iV9pY, gathered info: {'id': 'YwUQ_5iV9pY', 'title': 'Kendrick Lamar - wacced out murals (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=YwUQ_5iV9pY', 'album': 'Kendrick Lamar - wacced out murals (Official Audio)', 'year': '2024', 'duration_secs': 317}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/YwUQ_5iV9pY/Kendrick Lamar - wacced out murals (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=fuV4yQWdn_4, gathered info: {'id': 'fuV4yQWdn_4', 'title': 'squabble up', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=fuV4yQWdn_4', 'album': 'squabble up', 'year': '2024', 'duration_secs': 166}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/fuV4yQWdn_4/squabble up.mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=sNY_2TEmzho, gathered info: None
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/sNY_2TEmzho/Kendrick Lamar, SZA - luther.mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=wiALRpD0Ztg, gathered info: {'id': 'wiALRpD0Ztg', 'title': 'Kendrick Lamar - man at the garden (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=wiALRpD0Ztg', 'album': 'Kendrick Lamar - man at the garden (Official Audio)', 'year': '2024', 'duration_secs': 233}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/wiALRpD0Ztg/Kendrick Lamar - man at the garden (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=9PumlOWjXMM, gathered info: {'id': '9PumlOWjXMM', 'title': 'Kendrick Lamar - hey now (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=9PumlOWjXMM', 'album': 'Kendrick Lamar - hey now (Official Audio)', 'year': '2024', 'duration_secs': 218}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/9PumlOWjXMM/Kendrick Lamar - hey now (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=Ek7UvQPCQnE, gathered info: {'id': 'Ek7UvQPCQnE', 'title': 'Kendrick Lamar - reincarnated (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=Ek7UvQPCQnE', 'album': 'Kendrick Lamar - reincarnated (Official Audio)', 'year': '2024', 'duration_secs': 276}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/Ek7UvQPCQnE/Kendrick Lamar - reincarnated (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=U8F5G5wR1mk, gathered info: {'id': 'U8F5G5wR1mk', 'title': 'Kendrick Lamar - tv off (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=U8F5G5wR1mk', 'album': 'Kendrick Lamar - tv off (Official Audio)', 'year': '2024', 'duration_secs': 221}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/U8F5G5wR1mk/Kendrick Lamar - tv off (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=c7y2ziOBA1s, gathered info: {'id': 'c7y2ziOBA1s', 'title': 'Kendrick Lamar - dodger blue (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=c7y2ziOBA1s', 'album': 'Kendrick Lamar - dodger blue (Official Audio)', 'year': '2024', 'duration_secs': 131}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/c7y2ziOBA1s/Kendrick Lamar - dodger blue (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=cbHkzwa0QmM, gathered info: {'id': 'cbHkzwa0QmM', 'title': 'Kendrick Lamar - peekaboo (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=cbHkzwa0QmM', 'album': 'Kendrick Lamar - peekaboo (Official Audio)', 'year': '2024', 'duration_secs': 156}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/cbHkzwa0QmM/Kendrick Lamar - peekaboo (Official Audio).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+Webpage url: https://www.youtube.com/watch?v=MRkOSkBbjSw, gathered info: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141}
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: ERROR]
+Error: 'MetadataPostProcessor' object has no attribute 'song_downloader'
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/TeMUaLszVm8/1nonly - PLAYAZ NEVER DIE.mp3
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+lyrics written to CHUMPCHANGE
+
+[01-01-1900: 12:00:00 AM]
+[LOG: INFO]
+new_path: supposedly: songs/4ahi1T-EqzM/CHUMPCHANGE.mp3
+
+[12-26-2026: 12:40:34 PM]
+[LOG: INFO]
+lyrics written to CHUMPCHANGE
+
+[12-26-2026: 12:40:34 PM]
+[LOG: INFO]
+new_path: supposedly: songs/4ahi1T-EqzM/CHUMPCHANGE.mp3
+
+[12-26-2026: 12:40:34 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '4ahi1T-EqzM', 'title': 'CHUMPCHANGE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=4ahi1T-EqzM', 'album': 'ONLY IF I DIE, WOULD I NOT BE', 'year': '2026', 'duration_secs': 118}
+
+[12-26-2026: 12:48:59 PM]
+[LOG: INFO]
+lyrics written to CHUMPCHANGE
+
+[12-26-2026: 12:48:59 PM]
+[LOG: INFO]
+new_path: supposedly: songs/4ahi1T-EqzM/CHUMPCHANGE.mp3
+
+[12-26-2026: 12:48:59 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '4ahi1T-EqzM', 'title': 'CHUMPCHANGE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=4ahi1T-EqzM', 'album': 'ONLY IF I DIE, WOULD I NOT BE', 'year': '2026', 'duration_secs': 118}
+
+[12-26-2026: 12:48:59 PM]
+[LOG: ERROR]
+Error: 'lyrics_filepath'
+
+[12-26-2026: 12:50:34 PM]
+[LOG: INFO]
+lyrics written to CHUMPCHANGE
+
+[12-26-2026: 12:50:34 PM]
+[LOG: INFO]
+new_path: supposedly: songs/4ahi1T-EqzM/CHUMPCHANGE.mp3
+
+[12-26-2026: 12:50:34 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '4ahi1T-EqzM', 'title': 'CHUMPCHANGE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=4ahi1T-EqzM', 'album': 'ONLY IF I DIE, WOULD I NOT BE', 'year': '2026', 'duration_secs': 118}
+
+[12-26-2026: 12:50:34 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/4ahi1T-EqzM/lyrics.lrc
+
+[12-26-2026: 12:55:43 PM]
+[LOG: INFO]
+lyrics written to CHUMPCHANGE
+
+[12-26-2026: 12:55:43 PM]
+[LOG: INFO]
+new_path: supposedly: songs/4ahi1T-EqzM/CHUMPCHANGE.mp3
+
+[12-26-2026: 12:55:43 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '4ahi1T-EqzM', 'title': 'CHUMPCHANGE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=4ahi1T-EqzM', 'album': 'ONLY IF I DIE, WOULD I NOT BE', 'year': '2026', 'duration_secs': 118}
+
+[12-26-2026: 12:55:43 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/4ahi1T-EqzM/lyrics.lrc
+
+[12-26-2026: 12:55:43 PM]
+[LOG: ERROR]
+Error: 3 validation errors for SongBase
+directory_path
+  Input should be a valid string [type=string_type, input_value=PosixPath('songs/4ahi1T-EqzM'), input_type=PosixPath]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+song_file_path
+  Input should be a valid string [type=string_type, input_value=PosixPath('songs/4ahi1T-EqzM/CHUMPCHANGE.mp3'), input_type=PosixPath]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+lyrics_file_path
+  Input should be a valid string [type=string_type, input_value=PosixPath('songs/4ahi1T-EqzM/lyrics.lrc'), input_type=PosixPath]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+
+[12-26-2026: 12:57:15 PM]
+[LOG: INFO]
+lyrics written to LONERS ANTHEM
+
+[12-26-2026: 12:57:15 PM]
+[LOG: INFO]
+new_path: supposedly: songs/fm9Q9ZlyiqU/LONERS ANTHEM.mp3
+
+[12-26-2026: 12:57:15 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'fm9Q9ZlyiqU', 'title': 'LONERS ANTHEM', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=fm9Q9ZlyiqU', 'album': 'LONERS ANTHEM', 'year': '2022', 'duration_secs': 179}
+
+[12-26-2026: 12:57:15 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/fm9Q9ZlyiqU/lyrics.lrc
+
+[12-26-2026: 12:57:15 PM]
+[LOG: DEBUG]
+The new song: yt_id='fm9Q9ZlyiqU' title='LONERS ANTHEM' artist='WHO SHOT SCOTT' webpage_url='https://www.youtube.com/watch?v=fm9Q9ZlyiqU' album='LONERS ANTHEM' release_year=2022 directory_path='songs/fm9Q9ZlyiqU' song_file_path='songs/fm9Q9ZlyiqU/LONERS ANTHEM.mp3' lyrics_file_path='songs/fm9Q9ZlyiqU/lyrics.lrc'
+
+[12-26-2026: 01:19:50 PM]
+[LOG: INFO]
+lyrics written to LONERS ANTHEM
+
+[12-26-2026: 01:19:50 PM]
+[LOG: INFO]
+new_path: supposedly: songs/fm9Q9ZlyiqU/LONERS ANTHEM.mp3
+
+[12-26-2026: 01:19:50 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'fm9Q9ZlyiqU', 'title': 'LONERS ANTHEM', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=fm9Q9ZlyiqU', 'album': 'LONERS ANTHEM', 'year': '2022', 'duration_secs': 179}
+
+[12-26-2026: 01:19:50 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/fm9Q9ZlyiqU/lyrics.lrc
+
+[12-26-2026: 01:19:50 PM]
+[LOG: ERROR]
+Error: 'generator' object has no attribute 'add'
+
+[12-26-2026: 01:21:28 PM]
+[LOG: INFO]
+lyrics written to 1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]
+
+[12-26-2026: 01:21:28 PM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[12-26-2026: 01:21:28 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141}
+
+[12-26-2026: 01:21:28 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/MRkOSkBbjSw/lyrics.lrc
+
+[12-26-2026: 01:21:28 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x111ef7200>
+

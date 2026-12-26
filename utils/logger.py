@@ -18,7 +18,7 @@ class Logger:
         write_to_file(self.filepath, new_content)
 
     def get_formatted_time(self):
-        now = datetime.time()
+        now = datetime.datetime.now()
         return now.strftime("%m-%d-%Y: %I:%M:%S %p")
 
     def info(self, msg: str) -> None:
