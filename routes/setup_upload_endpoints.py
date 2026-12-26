@@ -16,18 +16,20 @@ async def upload_single_file(file: UploadFile):
         return {"data": "literally not real"}
 
     else:
-        Path.mkdir(Path("songs") / file.filename.split(".")[0], exist_ok=True)
-        filepath = Path("songs") / file.filename.split(".")[0] / file.filename
+        if file.filename:
+            Path.mkdir(Path("songs") / file.filename.split(".")[0], exist_ok=True)
+            filepath = Path("songs") / file.filename.split(".")[0] / file.filename
 
-        if filepath.exists():
-            logger.info(msg=f"{filepath} already exists. From: {__name__}")
-            return {"data": "this already exists"}
+            if filepath.exists():
+                logger.info(msg=f"{filepath} already exists. From: {__name__}")
+                return {"data": "this already exists"}
 
-        content = await file.read()
-        if content is not None:
-            writeb_to_file(path=filepath, content=content)
+            content = await file.read()
+            if content is not None:
+                writeb_to_file(path=filepath, content=content)
 
-        return {"filename": file.filename}
+            return {"filename": file.filename}
+    return {"data": "fail bru"}
 
 @router.post('/upload-multiple')
 async def upload_multiple_file(files: List[UploadFile]):

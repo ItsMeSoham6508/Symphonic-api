@@ -13,8 +13,5 @@ def setup_all_endpoints(app: FastAPI) -> FastAPI:
     return app
 
 __all__ = (
-    "setup_song_endpoints",
-    "upload_router",
-    "setup_ytdlp_endpoints",
     "setup_all_endpoints"
 )

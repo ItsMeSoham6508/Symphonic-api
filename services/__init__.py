@@ -1,5 +1,8 @@
-from .songs_service import SongsService
+from .songs_service import SongsService, PlaylistBase, SongBase, PlaylistSongTenancy
 
 __all__ = (
-    'SongsService()'
+    'SongsService',
+    'PlaylistBase',
+    'SongBase',
+    'PlaylistSongTenancy'
 )

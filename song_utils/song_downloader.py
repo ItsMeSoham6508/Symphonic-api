@@ -45,7 +45,7 @@ class SongDownloader:
                         {
                             'id': i['id'],
                             "title": i['title'],
-                            "artist": i['channel'],
+                            "artist": i['channel'], # pyright: ignore[reportTypedDictNotRequiredAccess]
                             "webpage_url": i['webpage_url']
                         }
                         for i in information['entries']
