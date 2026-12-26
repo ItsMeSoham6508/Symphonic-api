@@ -1,28 +1,15 @@
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
-from models import Playlists, Songs
-from services.services import AppService
+from models import PlaylistSongTenancies, Playlists, Songs
+from services.services_classes import (
+    AppService, 
+    PlaylistBase, 
+    PlaylistSongTenancy, 
+    SongBase, 
+    UpdatePlaylistBase, 
+    UpdateSongBase
+)
 
-class PlaylistBase(BaseModel):
-    playlist_name: str
-    description: str
-
-class SongBase(BaseModel):
-    yt_id: str
-    title: str
-    artist: str | None
-    webpage_url: str | None
-    album: str | None
-    release_year: int | None
-    directory_path: str | None
-    song_file_path: str | None
-    lyrics_file_path: str | None
-
-class PlaylistSongTenancy(BaseModel):
-    song_id: int
-    playlist_id: int
-
-#https://www.youtube.com/watch?v=H9Blu0kWdZE
 class SongsService(AppService):
     def __init__(self, db: Session):
         super().__init__(db=db)
@@ -51,6 +38,13 @@ class SongsService(AppService):
         self.db.refresh(db_song)
         return db_song
 
+    def create_playsong_association(self, association: PlaylistSongTenancy):
+        db_playsong_association = PlaylistSongTenancies(song_id=association.song_id, playlist_id=association.playlist_id)
+        self.db.add(db_playsong_association)
+        self.db.commit()
+        self.db.refresh(db_playsong_association)
+        return db_playsong_association
+
     def get_playlist_by_id(self, playlist_id: int):
         result = self.db.query(Playlists).filter(Playlists.id == playlist_id).first()
         return result
@@ -76,3 +70,58 @@ class SongsService(AppService):
     def get_song_by_id(self, song_id: int):
         result = self.db.query(Songs).filter(Songs.id == song_id).first()
         return result
+
+    def get_playsong_association(self, association: PlaylistSongTenancy):
+        playsong_association = self.db.query(
+            PlaylistSongTenancies
+        ).filter(
+            PlaylistSongTenancies.playlist_id == association.playlist_id 
+            and PlaylistSongTenancies.song_id == association.song_id
+        ).first()
+        return playsong_association
+
+    def update_song(self, update_song: UpdateSongBase):
+        if (song := self.get_song_by_id(song_id=update_song.update_id)) is not None:
+            song.yt_id = update_song.yt_id
+            song.title = update_song.title
+            song.artist = update_song.artist
+            song.webpage_url = update_song.webpage_url
+            song.album = update_song.album
+            song.release_year = update_song.release_year
+            song.directory_path = update_song.directory_path
+            song.song_file_path = update_song.song_file_path
+            song.lyrics_file_path = update_song.lyrics_file_path
+            self.db.commit()
+            return song
+        return None
+
+    def update_playlist(self, update_playlist: UpdatePlaylistBase):
+        if (playlist := self.get_playlist_by_id(playlist_id=update_playlist.id)):
+            playlist.description = update_playlist.description
+            playlist.playlist_name = update_playlist.playlist_name
+            self.db.commit()
+            return playlist
+        return None
+
+    def delete_playsong_association(self, association: PlaylistSongTenancy):
+        if (playsong_association := self.get_playsong_association(association=association)):
+            self.db.delete(playsong_association)
+            self.db.commit()
+            return playsong_association
+        return None
+
+    def delete_song(self, delete_id: int):
+        if (song := self.get_song_by_id(song_id=delete_id)) is not None:
+            song.playlists.clear()
+            self.db.delete(song)
+            self.db.commit()
+            return song
+        return None
+
+    def delete_playlist(self, delete_id: int):
+        if (playlist := self.get_playlist_by_id(playlist_id=delete_id)) is not None:
+            playlist.songs.clear()
+            self.db.delete(playlist)
+            self.db.commit()
+            return playlist
+        return None

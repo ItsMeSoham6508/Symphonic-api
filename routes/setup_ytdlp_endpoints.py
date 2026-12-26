@@ -1,5 +1,4 @@
 import asyncio
-from fastapi import FastAPI
 from fastapi.routing import APIRouter
 from song_utils.song_downloader import SongDownloader
 from song_utils.song_pipeline import SongPipeline
@@ -10,6 +9,7 @@ class UrlList(BaseModel):
     url_list: list[str]
 
 router = APIRouter()
+
 @router.get('/')
 def root():
     return {"message": "POST: /download-song, BODY: UrlList"}
@@ -35,4 +35,3 @@ async def download_song(url_list: UrlList):
     result = await run_task
 
     return {"data": result}
-

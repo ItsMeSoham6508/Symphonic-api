@@ -2,7 +2,6 @@ from utils.util import read_file, write_to_file
 import datetime
 from pathlib import Path
 
-
 class Logger:
     def __init__(self, filepath: str):
         self.filepath = filepath

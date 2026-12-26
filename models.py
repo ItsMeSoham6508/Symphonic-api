@@ -2,18 +2,18 @@ from sqlalchemy import String, Integer, ForeignKey, Column, Table
 from database import Base
 from sqlalchemy.orm import relationship
 
-# class PlaylistSongTenancies(Base):
-#     __tablename__ = "playlist_song_tenancy"
+class PlaylistSongTenancies(Base):
+    __tablename__ = "playlist_song_tenancy"
 
-#     song_id = Column(Integer, ForeignKey("songs.id"), primary_key=True)
-#     playlist_id = Column(Integer, ForeignKey("playlists.id"), primary_key=True)
+    song_id = Column(Integer, ForeignKey("songs.id", ondelete="CASCADE"), primary_key=True)
+    playlist_id = Column(Integer, ForeignKey("playlists.id", ondelete="CASCADE"), primary_key=True)
 
-playlist_song_tenancy = Table(
-    'playlist_song_tenancy', 
-    Base.metadata, 
-    Column('song_id', Integer, ForeignKey("songs.id")),
-    Column('playlist_id', Integer, ForeignKey("playlists.id"))
-)
+# playlist_song_tenancy = Table(
+#     'playlist_song_tenancy', 
+#     Base.metadata, 
+#     Column('song_id', Integer, ForeignKey("songs.id")),
+#     Column('playlist_id', Integer, ForeignKey("playlists.id"))
+# )
 
 class Playlists(Base):
     __tablename__ = "playlists"
@@ -22,6 +22,15 @@ class Playlists(Base):
     playlist_name = Column(String(255), index=True)
     description = Column(String(255), index=True)
     songs = relationship('Songs', secondary='playlist_song_tenancy', back_populates='playlists')
+
+    def to_json(self, include_songs=True):
+        return {
+            "id": self.id,
+            "playlist_name": self.playlist_name,
+            "description": self.description,
+            "songs": [song.to_json(include_playlists=False) for song in self.songs]
+            if include_songs else []
+        }
 
 class Songs(Base):
     __tablename__ = "songs"
@@ -38,10 +47,18 @@ class Songs(Base):
     lyrics_file_path = Column(String)
     playlists = relationship('Playlists', secondary='playlist_song_tenancy', back_populates='songs')
 
-
-# CREATE TABLE playlist_song_tenancy(
-# 	song_id INT REFERENCES songs(id),
-# 	playlist_id INT REFERENCES playlists(id),
-# 	PRIMARY KEY (song_id, playlist_id)
-# )
-
+    def to_json(self, include_playlists=True):
+        return {
+            "id": self.id,
+            "yt_id": self.yt_id,
+            "title": self.title,
+            "artist": self.artist,
+            "webpage_url": self.webpage_url,
+            "album": self.album,
+            "release_year": self.release_year,
+            "directory_path": self.directory_path,
+            "song_file_path": self.song_file_path,
+            "lyrics_file_path": self.lyrics_file_path,
+            "playlists": [playlist.to_json(include_songs=False) for playlist in self.playlists]
+            if include_playlists else []
+        }
