@@ -1,5 +1,7 @@
 from yt_dlp import YoutubeDL
 import requests
+import urllib.parse as uparse
+
 from song_utils.song_queue import SongTask
 
 class SongDownloader:
@@ -63,6 +65,13 @@ class SongDownloader:
             return []
 
     def is_playlist(self, song_task: SongTask) -> bool:
+
+        url = song_task.url
+        print(parse_result := uparse.urlparse(url=url))
+
+        if parse_result.path == '/playlist':
+            return True
+
         for i in [
             "https://www.youtube.com/playlist", 
             "https://music.youtube.com/playlist", 
@@ -123,3 +132,19 @@ class SongDownloader:
 
     def copy(self):
         return SongDownloader(format=self.format, output_dir=self.output_dir)
+
+# s = SongDownloader()
+
+# # is playlist
+# s1 = SongTask(url="https://youtube.com/playlist?list=PLh2G1hCRfgV0OvSD7Unb4WoJfT0tIMfz_&si=DXAGqqn8FeEpzWYE", reque=0, state=SongTaskState.PENDING)
+
+# # is not
+# s2 = SongTask(url="https://music.youtube.com/watch?v=4ahi1T-EqzM&si=LW6cnbeLNiZge86m&drli=1", reque=0, state=SongTaskState.PENDING)
+
+# # youtube music playlist
+# s3 = SongTask(url="https://music.youtube.com/playlist?list=PLh2G1hCRfgV2xxMKPox3e3bCQtZu1X-rw&si=sYhYIcpnkG4-N_Vl&drli=1", reque=0, state=SongTaskState.PENDING)
+
+# s4 = SongTask(url="https://m.youtube.com/playlist?list=PLebzEVYe-VjKrfqnhdV5mNoajp7tEWCo2", reque=0, state=SongTaskState.PENDING)
+
+# s.is_playlist(s1)
+# s.is_playlist(s4)

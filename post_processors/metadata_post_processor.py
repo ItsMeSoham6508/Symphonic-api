@@ -20,12 +20,12 @@ class MetadataPostProcessor(PostProcessor):
                     "album_name": song_info['album'],
                     "duration": song_info['duration_secs']
                 }
-    
+
                 song_lyrics = SongDownloader().get_lyrics(infodict=song_lyric_params)
-    
+
                 base_path = Path(f"songs/{song_info['id']}")
                 Path.mkdir(base_path, exist_ok=True)
-    
+
                 lyrics_filepath = base_path / "lyrics.lrc"
                 metadata_filepath = base_path / "metadata.json"
 
@@ -38,17 +38,14 @@ class MetadataPostProcessor(PostProcessor):
                     )
                     logger.info(f"lyrics written to {song_lyric_params['track_name']}")
                     info['lyrics_filepath'] = lyrics_filepath
-    
+
                 write_to_file(
                     path=metadata_filepath,
                     content=song_info,
                     is_json=True
                 )
 
-                
-
         except Exception as err:
             logger.error(f"Error: {err}")
-            
 
         return [], info

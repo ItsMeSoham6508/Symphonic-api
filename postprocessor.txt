@@ -263,3 +263,135 @@ new_path: supposedly: songs/MRkOSkBbjSw/lyrics.lrc
 [LOG: DEBUG]
 The new song: <models.Songs object at 0x111ef7200>
 
+[12-26-2026: 03:03:43 PM]
+[LOG: INFO]
+new_path: supposedly: songs/eXbX8dVd5rE/Tujhya majhya premachi godi-zapatlela.mp3
+
+[12-26-2026: 03:03:43 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'eXbX8dVd5rE', 'title': 'Tujhya majhya premachi godi-zapatlela', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Anil sonvane', 'webpage_url': 'https://www.youtube.com/watch?v=eXbX8dVd5rE', 'album': 'Tujhya majhya premachi godi-zapatlela', 'year': '2017', 'duration_secs': 221}
+
+[12-26-2026: 03:03:43 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:03:43 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x11357b9b0>
+
+[12-26-2026: 03:03:56 PM]
+[LOG: INFO]
+new_path: supposedly: songs/V056WNg3ECo/Zoobi Doobi - 3 Idiots ｜ Aamir Khan & Kareena Kapoor｜ Sonu Nigam,Shreya Ghoshal｜Shantanu M,Swanand K.mp3
+
+[12-26-2026: 03:03:56 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'V056WNg3ECo', 'title': 'Zoobi Doobi - 3 Idiots | Aamir Khan & Kareena Kapoor| Sonu Nigam,Shreya Ghoshal|Shantanu M,Swanand K', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Zee Music Company', 'webpage_url': 'https://www.youtube.com/watch?v=V056WNg3ECo', 'album': 'Zoobi Doobi - 3 Idiots | Aamir Khan & Kareena Kapoor| Sonu Nigam,Shreya Ghoshal|Shantanu M,Swanand K', 'year': '2021', 'duration_secs': 255}
+
+[12-26-2026: 03:03:56 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:03:56 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x1134bdca0>
+
+[12-26-2026: 03:04:10 PM]
+[LOG: INFO]
+lyrics written to Aal Izz Well
+
+[12-26-2026: 03:04:10 PM]
+[LOG: INFO]
+new_path: supposedly: songs/FEDZUR6WLnU/Aal Izz Well.mp3
+
+[12-26-2026: 03:04:10 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'FEDZUR6WLnU', 'title': 'Aal Izz Well', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Sonu Nigam', 'webpage_url': 'https://www.youtube.com/watch?v=FEDZUR6WLnU', 'album': '3 Idiots', 'year': '2021', 'duration_secs': 276}
+
+[12-26-2026: 03:04:10 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/FEDZUR6WLnU/lyrics.lrc
+
+[12-26-2026: 03:04:10 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x113fc4dd0>
+
+[12-26-2026: 03:04:23 PM]
+[LOG: INFO]
+new_path: supposedly: songs/UyB-JRZYWBI/Dhinka Chika.mp3
+
+[12-26-2026: 03:04:23 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'UyB-JRZYWBI', 'title': 'Dhinka Chika', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Amrita Kak - Topic', 'webpage_url': 'https://www.youtube.com/watch?v=UyB-JRZYWBI', 'album': 'Ready', 'year': '2014', 'duration_secs': 272}
+
+[12-26-2026: 03:04:23 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:04:23 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x114ac4650>
+
+[12-26-2026: 03:04:38 PM]
+[LOG: INFO]
+new_path: supposedly: songs/Pqj5kkGOgF0/LOVE IS A WASTE OF TIME.mp3
+
+[12-26-2026: 03:04:38 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'Pqj5kkGOgF0', 'title': 'LOVE IS A WASTE OF TIME', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Sonu Nigam', 'webpage_url': 'https://www.youtube.com/watch?v=Pqj5kkGOgF0', 'album': 'PK', 'year': '2015', 'duration_secs': 270}
+
+[12-26-2026: 03:04:38 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:04:38 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x1134bc0b0>
+
+[12-26-2026: 03:04:55 PM]
+[LOG: INFO]
+new_path: supposedly: songs/D9nsV3_YEeI/Bum Bum Bole.mp3
+
+[12-26-2026: 03:04:55 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'D9nsV3_YEeI', 'title': 'Bum Bum Bole', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Aamirkhan - Topic', 'webpage_url': 'https://www.youtube.com/watch?v=D9nsV3_YEeI', 'album': 'Taare Zameen Par', 'year': '2014', 'duration_secs': 336}
+
+[12-26-2026: 03:04:55 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:04:55 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x114a50f80>
+
+[12-26-2026: 03:05:09 PM]
+[LOG: INFO]
+new_path: supposedly: songs/WKX5x3KZXfY/Chaiyya Chaiyya HD.mp3
+
+[12-26-2026: 03:05:09 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'WKX5x3KZXfY', 'title': 'Chaiyya Chaiyya HD', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Shahadat Ali Vlogs', 'webpage_url': 'https://www.youtube.com/watch?v=WKX5x3KZXfY', 'album': 'Chaiyya Chaiyya HD', 'year': '2015', 'duration_secs': 387}
+
+[12-26-2026: 03:05:09 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:05:09 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x11357d7f0>
+
+[12-26-2026: 03:05:22 PM]
+[LOG: INFO]
+new_path: supposedly: songs/khlR5jM2ZrI/Dard - E - Disco.mp3
+
+[12-26-2026: 03:05:22 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'khlR5jM2ZrI', 'title': 'Dard - E - Disco', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Sukhwinder Singh', 'webpage_url': 'https://www.youtube.com/watch?v=khlR5jM2ZrI', 'album': 'Om Shanti Om', 'year': '2015', 'duration_secs': 269}
+
+[12-26-2026: 03:05:22 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-26-2026: 03:05:22 PM]
+[LOG: DEBUG]
+The new song: <models.Songs object at 0x1134be1b0>
+

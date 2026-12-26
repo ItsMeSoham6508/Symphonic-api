@@ -2,7 +2,7 @@ from pathlib import Path
 from typing import List
 import uuid
 import mutagen as mt
-from fastapi import FastAPI, UploadFile, APIRouter
+from fastapi import  UploadFile, APIRouter
 from utils import Logger
 from utils import writeb_to_file
 
