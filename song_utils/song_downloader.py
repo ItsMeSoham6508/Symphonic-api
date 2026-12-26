@@ -16,8 +16,7 @@ class SongDownloader:
             'paths': {
                 'home': self.output_dir
             },
-            'writethumbnail': True,
-            # 'cookiesfrombrowser': ('firefox',)
+            'writethumbnail': True
         }
         self.ydl = YoutubeDL(self.opts)
 
@@ -83,7 +82,6 @@ class SongDownloader:
     def get_song_info(self, url: str, download: bool = False) -> dict | None:
         try:
             information = self.ydl.extract_info(url=url, download=download)
-            print("something is happening")
             formats = [i["audio_ext"] for i in information["formats"]]
             for x in range(0, formats.count('none')):
                 formats.remove('none')
@@ -131,19 +129,3 @@ class SongDownloader:
 
     def copy(self):
         return SongDownloader(format=self.format, output_dir=self.output_dir)
-
-# s = SongDownloader()
-
-# # is playlist
-# s1 = SongTask(url="https://youtube.com/playlist?list=PLh2G1hCRfgV0OvSD7Unb4WoJfT0tIMfz_&si=DXAGqqn8FeEpzWYE", reque=0, state=SongTaskState.PENDING)
-
-# # is not
-# s2 = SongTask(url="https://music.youtube.com/watch?v=4ahi1T-EqzM&si=LW6cnbeLNiZge86m&drli=1", reque=0, state=SongTaskState.PENDING)
-
-# # youtube music playlist
-# s3 = SongTask(url="https://music.youtube.com/playlist?list=PLh2G1hCRfgV2xxMKPox3e3bCQtZu1X-rw&si=sYhYIcpnkG4-N_Vl&drli=1", reque=0, state=SongTaskState.PENDING)
-
-# s4 = SongTask(url="https://m.youtube.com/playlist?list=PLebzEVYe-VjKrfqnhdV5mNoajp7tEWCo2", reque=0, state=SongTaskState.PENDING)
-
-# s.is_playlist(s1)
-# s.is_playlist(s4)

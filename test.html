@@ -15,6 +15,7 @@
             const data = await result.json()
             console.log(data)
             const songsListP = document.getElementById('songs-list')
+            songsListP.innerText = ""
             data.data.forEach(element => {
                 console.log(element)
                 songsListP.innerText += element.title + ", " + element.id + '\n'
@@ -32,7 +33,7 @@
 
 <body>
     <p id="songs-list"></p>
-    <audio id="audio-shi" src="http://127.0.0.1:8000/api/songs/test?song_id=9" type="audio/mp3" controls></audio>
+    <audio id="audio-shi" src="http://127.0.0.1:8000/api/songs/test?song_id=9" controls></audio>
     <button onclick="getSongs()">Get Songs</button>
     <form onsubmit="return false">
         <label for="songid">Id:</label>

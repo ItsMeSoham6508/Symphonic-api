@@ -49,9 +49,10 @@ async def upload_multiple_file(files: List[UploadFile]):
 #     return result
 
 def validate_file(file: UploadFile) -> bool:
+    logger = Logger('endpoints.txt')
     try:
         f = mt.File(file.file)
         return f is not None
     except mt.MutagenError as err:
-        print(err)
+        logger.error(f"Error: {err}")
         return False

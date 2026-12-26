@@ -1,9 +1,7 @@
 import asyncio
-from pathlib import Path
 from random import randint
 from song_utils.song_downloader import SongDownloader
 from song_utils.song_queue import SongQueue, SongTask, SongTaskState
-from utils.util import write_to_file
 
 class SongPipeline:
     def __init__(self, song_downloader: SongDownloader, song_queue: SongQueue):
@@ -17,7 +15,6 @@ class SongPipeline:
             self.song_queue.add_song(url=url)
         self.song_queue.remove()
 
-    # This method consolidates the song metadata and lyrics but not the new file path
     async def run(self):
         while not self.song_queue.is_empty():
             task: SongTask = self.song_queue.peek()
@@ -29,11 +26,7 @@ class SongPipeline:
                 continue
 
             task.state = SongTaskState.IN_PROGRESS
-
-            # metadata_task = asyncio.create_task(self.metadata_job(song_task=task))
             download_task = asyncio.create_task(self.download_job(song_task=task))
-
-            # metadata_task_result = await metadata_task
             download_task_result = await download_task
 
             if not download_task_result:
@@ -55,52 +48,14 @@ class SongPipeline:
             "jobs": self.finished_jobs_queue
         }
 
-    # async def metadata_job(self, song_task):
-    #     return await asyncio.to_thread(
-    #         self._metadata_job,
-    #         song_task=song_task
-    #     )
-
     async def download_job(self, song_task):
         return await asyncio.to_thread(
             self._download_job,
             song_task=song_task
         )
 
-    # def _metadata_job(self, song_task: SongTask):
-    #     song_info: dict = self.song_downloader.get_song_info(url=song_task.url)
-
-    #     if song_info is not None:
-    #         song_lyric_params = {
-    #             "track_name": song_info['title'],
-    #             "artist_name": song_info['artist'],
-    #             "album_name": song_info['album'],
-    #             "duration": song_info['duration_secs']
-    #         }
-
-    #         song_lyrics = self.song_downloader.get_lyrics(infodict=song_lyric_params)
-
-    #         base_path = Path(f"songs/{song_info['id']}")
-    #         Path.mkdir(base_path, exist_ok=True)
-
-    #         lyrics_filepath = base_path / "lyrics.lrc"
-    #         metadata_filepath = base_path / "metadata.json"
-
-    #         if song_lyrics is not None:
-    #             write_to_file(
-    #                 path=lyrics_filepath,
-    #                 content=song_lyrics['syncedLyrics'],
-    #             )
-
-    #         write_to_file(
-    #             path=metadata_filepath,
-    #             content=song_info,
-    #             is_json=True
-    #         )
-
     def _download_job(self, song_task: SongTask):
         success = self.song_downloader.download_song(url=song_task.url)
-        # result = self.song_downloader.get_song_info(url=song_task.url, download=True)
         return success
 
     def summarize_final_job_queue(self) -> None:
@@ -116,8 +71,6 @@ class SongPipeline:
                 successful.append(task)
             else:
                 failed.append(task)
-
-        
 
         print("=======-SUMMARY OF JOBS-=======\n")
         print("----Successful Jobs----")
