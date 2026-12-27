@@ -1,7 +1,16 @@
+from enum import Enum, auto
+
 from yt_dlp import YoutubeDL
 import requests
 import urllib.parse as uparse
+
+from yt_dlp.utils import DownloadError
 from song_utils.song_queue import SongTask
+
+class DownloadTaskResult(Enum):
+    REJECTED = auto()
+    SUCCESS = auto()
+    ERR = auto()
 
 class SongDownloader:
     def __init__(self, format: str = "mp3", output_dir: str = "songs") -> None:
@@ -23,10 +32,14 @@ class SongDownloader:
     def download_song(self, url: str) -> bool:
         try:
             self.ydl.download(url_list=[url])
+            return DownloadTaskResult.SUCCESS
+        except DownloadError as err:
+            if "Unsupported URL" in err.msg or "This video is unavailable" in err.msg:
+                return DownloadTaskResult.REJECTED
+            return DownloadTaskResult.ERR
         except Exception as err:
-            print(err)
-            return False
-        return True
+            print("diddy"+ err)
+            return DownloadTaskResult.ERR
 
     def get_playlist_info(self, url: str) -> dict:
         try:
@@ -65,7 +78,7 @@ class SongDownloader:
     def is_playlist(self, song_task: SongTask) -> bool:
 
         url = song_task.url
-        print(parse_result := uparse.urlparse(url=url))
+        parse_result = uparse.urlparse(url=url)
 
         if parse_result.path == '/playlist':
             return True

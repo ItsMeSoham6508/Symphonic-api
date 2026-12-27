@@ -47,6 +47,6 @@ class DBPostProcessor(PostProcessor):
 
             logger.debug(f"The new song: {created_song}")
         except Exception as err:
-            logger.error(f"Error: {err}")
+            logger.error(f"Error: {err}" + str(type(err).__name__))
 
         return [], info

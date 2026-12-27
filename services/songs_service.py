@@ -1,5 +1,7 @@
-from pydantic import BaseModel
+from math import log
+from urllib.parse import urlparse, parse_qs
 from sqlalchemy.orm import Session
+from yt_dlp import YoutubeDL
 from db.models import PlaylistSongTenancies, Playlists, Songs
 from services.services_classes import (
     AppService, 
@@ -9,6 +11,7 @@ from services.services_classes import (
     UpdatePlaylistBase, 
     UpdateSongBase
 )
+from utils.logger import Logger
 
 class SongsService(AppService):
     def __init__(self, db: Session):
@@ -71,6 +74,37 @@ class SongsService(AppService):
     def get_song_by_id(self, song_id: int):
         result = self.db.query(Songs).filter(Songs.id == song_id).first()
         return result
+
+    # def is_supported(url):
+    #     extractors = 
+    #     for e in extractors:
+    #         if e.suitable(url) and e.IE_NAME != 'generic':
+    #             return True
+    #     return False
+
+    def check_url_exists(self, url: str):
+        logger = Logger('custom.txt')
+        parse_result = urlparse(url=url)
+        if not parse_result:
+            return True
+        if parse_result.netloc not in ["music.youtube.com", "www.youtube.com", "youtube.com", "m.youtube.com"]:
+            return True
+        try:
+            v_param = parse_qs(parse_result.query)['v'][0]
+            result = self.db.query(Songs).filter(Songs.yt_id == v_param).all()
+            
+            logger.info(f"{result}, vparam={v_param}")
+            if result is None or result == []:
+                return False
+        except KeyError as err:
+            logger.error(f"KeyError: {err}")
+            return True
+        except Exception as err:
+            logger.error(f"Error: {err}" + str(type(err).__name__)) 
+            return True
+
+        logger.info(f"{url} exists in db alr")
+        return True
 
     def get_playsong_association(self, association: PlaylistSongTenancy):
         playsong_association = self.db.query(
