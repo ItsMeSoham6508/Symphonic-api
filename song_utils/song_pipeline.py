@@ -19,14 +19,8 @@ class SongPipeline:
         self.song_queue.remove()
 
     async def run(self):
-        # for failed_job in self.song_queue.rejected_jobs:
-        #     self.finished_jobs_queue.add_song(url=failed_job, reque=0, state=SongTaskState.FAIL)
-
         while not self.song_queue.is_empty():
             task: SongTask = self.song_queue.peek()
-
-            
-
             is_playlist = self.song_downloader.is_playlist(song_task=task)
 
             if is_playlist:
@@ -46,7 +40,6 @@ class SongPipeline:
             download_task_result = await download_task
 
             logger = Logger('pipeline.txt')
-
 
             if download_task_result is None:
                 self.song_queue.remove()

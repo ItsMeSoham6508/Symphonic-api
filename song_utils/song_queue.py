@@ -19,26 +19,19 @@ class SongQueue:
         self.reque_max = reque_max
         self.data = []
         self.size = 0
-        self.rejected_jobs = []
         for url in url_list:
-            # if self.validate(url):
             self.add_song(url=url)
-            # self.rejected_jobs.append(url)
 
-    def validate(self, url: str) -> bool:
-        if type(url) == str:
-            parse_result = uparse.urlparse(url=url)
-            if parse_result.netloc == "www.youtube.com" or parse_result.netloc == "music.youtube.com":
-                return True
-        return False
+    # def validate(self, url: str) -> bool:
+    #     if type(url) == str:
+    #         parse_result = uparse.urlparse(url=url)
+    #         if parse_result.netloc == "www.youtube.com" or parse_result.netloc == "music.youtube.com":
+    #             return True
+    #     return False
 
     def add_song(self, url: str, reque: int = 0, state: SongTaskState = SongTaskState.PENDING) -> bool:
-        # if not self.validate(url):
-        #     return False
-
         self.data.append(SongTask(url=url, reque=reque, state=state))
         self.size += 1
-
         return True
 
     def peek(self) -> str | None:

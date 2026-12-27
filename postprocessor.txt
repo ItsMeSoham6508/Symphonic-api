@@ -1165,3 +1165,163 @@ thumbnail: songs/G5YwhjCywvw/image.jpg
 [LOG: DEBUG]
 The new song: <db.models.Songs object at 0x1098a0860>
 
+[12-27-2026: 03:54:34 PM]
+[LOG: INFO]
+new_path: supposedly: songs/TeMUaLszVm8/1nonly - PLAYAZ NEVER DIE.mp3
+
+[12-27-2026: 03:54:34 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'TeMUaLszVm8', 'title': '1nonly - PLAYAZ NEVER DIE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=TeMUaLszVm8', 'album': '1nonly - PLAYAZ NEVER DIE', 'year': '2026', 'duration_secs': 113, 'thumbnail': 'https://i.ytimg.com/vi/TeMUaLszVm8/maxresdefault.jpg'}
+
+[12-27-2026: 03:54:34 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-27-2026: 03:54:34 PM]
+[LOG: DEBUG]
+thumbnail: songs/TeMUaLszVm8/image.jpg
+
+[12-27-2026: 03:54:34 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10cc060c0>
+
+[12-27-2026: 03:54:43 PM]
+[LOG: INFO]
+new_path: supposedly: songs/W20U9lJyamQ/1nonly - TELL ME WHY (Official Music Video).mp3
+
+[12-27-2026: 03:54:43 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'W20U9lJyamQ', 'title': '1nonly - TELL ME WHY (Official Music Video)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=W20U9lJyamQ', 'album': '1nonly - TELL ME WHY (Official Music Video)', 'year': '2026', 'duration_secs': 145, 'thumbnail': 'https://i.ytimg.com/vi_webp/W20U9lJyamQ/maxresdefault.webp'}
+
+[12-27-2026: 03:54:43 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-27-2026: 03:54:43 PM]
+[LOG: DEBUG]
+thumbnail: songs/W20U9lJyamQ/image.webp
+
+[12-27-2026: 03:54:43 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10cfaba70>
+
+[12-27-2026: 03:54:55 PM]
+[LOG: INFO]
+lyrics written to CHUMPCHANGE
+
+[12-27-2026: 03:54:55 PM]
+[LOG: INFO]
+new_path: supposedly: songs/4ahi1T-EqzM/CHUMPCHANGE.mp3
+
+[12-27-2026: 03:54:55 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '4ahi1T-EqzM', 'title': 'CHUMPCHANGE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=4ahi1T-EqzM', 'album': 'ONLY IF I DIE, WOULD I NOT BE', 'year': '2026', 'duration_secs': 118, 'thumbnail': 'https://i.ytimg.com/vi_webp/4ahi1T-EqzM/maxresdefault.webp'}
+
+[12-27-2026: 03:54:55 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/4ahi1T-EqzM/lyrics.lrc
+
+[12-27-2026: 03:54:55 PM]
+[LOG: DEBUG]
+thumbnail: songs/4ahi1T-EqzM/image.webp
+
+[12-27-2026: 03:54:55 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10cbaec60>
+
+[12-27-2026: 03:55:05 PM]
+[LOG: INFO]
+lyrics written to 1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]
+
+[12-27-2026: 03:55:05 PM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[12-27-2026: 03:55:05 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141, 'thumbnail': 'https://i.ytimg.com/vi/MRkOSkBbjSw/maxresdefault.jpg'}
+
+[12-27-2026: 03:55:05 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/MRkOSkBbjSw/lyrics.lrc
+
+[12-27-2026: 03:55:05 PM]
+[LOG: DEBUG]
+thumbnail: songs/MRkOSkBbjSw/image.jpg
+
+[12-27-2026: 03:55:05 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10ccf6510>
+
+[12-27-2026: 03:55:17 PM]
+[LOG: INFO]
+lyrics written to Off My Head
+
+[12-27-2026: 03:55:17 PM]
+[LOG: INFO]
+new_path: supposedly: songs/T-WSI6wjiis/Off My Head.mp3
+
+[12-27-2026: 03:55:17 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'T-WSI6wjiis', 'title': 'Off My Head', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Oliver Malcolm', 'webpage_url': 'https://www.youtube.com/watch?v=T-WSI6wjiis', 'album': 'Off My Head', 'year': '2025', 'duration_secs': 111, 'thumbnail': 'https://i.ytimg.com/vi_webp/T-WSI6wjiis/maxresdefault.webp'}
+
+[12-27-2026: 03:55:17 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/T-WSI6wjiis/lyrics.lrc
+
+[12-27-2026: 03:55:17 PM]
+[LOG: DEBUG]
+thumbnail: songs/T-WSI6wjiis/image.webp
+
+[12-27-2026: 03:55:17 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10cbe7c80>
+
+[12-27-2026: 03:55:28 PM]
+[LOG: INFO]
+lyrics written to Ghosts
+
+[12-27-2026: 03:55:28 PM]
+[LOG: INFO]
+new_path: supposedly: songs/zOWUHVs7jew/Ghosts.mp3
+
+[12-27-2026: 03:55:28 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'zOWUHVs7jew', 'title': 'Ghosts', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Oliver Malcolm', 'webpage_url': 'https://www.youtube.com/watch?v=zOWUHVs7jew', 'album': 'Ghosts', 'year': '2026', 'duration_secs': 207, 'thumbnail': 'https://i.ytimg.com/vi_webp/zOWUHVs7jew/maxresdefault.webp'}
+
+[12-27-2026: 03:55:28 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/zOWUHVs7jew/lyrics.lrc
+
+[12-27-2026: 03:55:28 PM]
+[LOG: DEBUG]
+thumbnail: songs/zOWUHVs7jew/image.webp
+
+[12-27-2026: 03:55:28 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10a17bf80>
+
+[12-27-2026: 03:55:38 PM]
+[LOG: INFO]
+lyrics written to LONERS ANTHEM
+
+[12-27-2026: 03:55:38 PM]
+[LOG: INFO]
+new_path: supposedly: songs/fm9Q9ZlyiqU/LONERS ANTHEM.mp3
+
+[12-27-2026: 03:55:38 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'fm9Q9ZlyiqU', 'title': 'LONERS ANTHEM', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=fm9Q9ZlyiqU', 'album': 'LONERS ANTHEM', 'year': '2022', 'duration_secs': 179, 'thumbnail': 'https://i.ytimg.com/vi_webp/fm9Q9ZlyiqU/maxresdefault.webp'}
+
+[12-27-2026: 03:55:38 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/fm9Q9ZlyiqU/lyrics.lrc
+
+[12-27-2026: 03:55:38 PM]
+[LOG: DEBUG]
+thumbnail: songs/fm9Q9ZlyiqU/image.webp
+
+[12-27-2026: 03:55:38 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10ca60170>
+
