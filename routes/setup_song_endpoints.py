@@ -8,37 +8,37 @@ from services.songs_service import SongsService
 
 router = APIRouter()
 
-@router.get('/')
-async def stream_song(song_title: str):
-    filepath = Path("songs") / song_title
-    if not filepath.is_dir():
-        return {"data": "This song does not exist"}
+# @router.get('/')
+# async def stream_song(song_title: str):
+#     filepath = Path("songs") / song_title
+#     if not filepath.is_dir():
+#         return {"data": "This song does not exist"}
 
-    file_list = filepath.iterdir()
-    correct = None
+#     file_list = filepath.iterdir()
+#     correct = None
 
-    for file in file_list:
-        if file is None:
-            continue
-        if file.suffix in ['.mp3', '.wav', '.mp4']:
-            correct = file
-            break
+#     for file in file_list:
+#         if file is None:
+#             continue
+#         if file.suffix in ['.mp3', '.wav', '.mp4']:
+#             correct = file
+#             break
 
-    if correct is None:
-        return {"data": "no song in dir"}
+#     if correct is None:
+#         return {"data": "no song in dir"}
 
-    media_types = {
-        ".mp3": "audio/mpeg",
-        ".wav": "audio/wav",
-        ".m4a": "audio/mp4",
-        ".ogg": "audio/ogg",
-    }
+#     media_types = {
+#         ".mp3": "audio/mpeg",
+#         ".wav": "audio/wav",
+#         ".m4a": "audio/mp4",
+#         ".ogg": "audio/ogg",
+#     }
 
-    return FileResponse(
-        path=correct, 
-        media_type=media_types.get(correct.suffix.lower()),
-        filename=correct.name
-    )
+#     return FileResponse(
+#         path=correct, 
+#         media_type=media_types.get(correct.suffix.lower()),
+#         filename=correct.name
+#     )
 
 
 @router.get('/test')
@@ -76,7 +76,7 @@ async def get_library_size():
     file_size_gb = file_size_mb / 1024
 
     return {
-        "KB": file_size_kb,
-        "MB": file_size_mb,
+        "KB": f"{file_size_kb:.2f} KB",
+        "MB": f"{file_size_mb:.2f} MB",
         "GB": f"{file_size_gb:.2f} GB"
     }
