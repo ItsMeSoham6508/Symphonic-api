@@ -33,6 +33,7 @@ class SongPipeline:
             if url_exists:
                 removed = self.song_queue.remove()
                 self.finished_jobs_queue.add_song(url=removed.url, reque=removed.reque, state=SongTaskState.FAIL)
+                logger.info(f"{task.url} exists")
                 continue
 
             task.state = SongTaskState.IN_PROGRESS
@@ -48,22 +49,22 @@ class SongPipeline:
             if download_task_result == DownloadTaskResult.REJECTED:
                 self.finished_jobs_queue.add_song(url=task.url, reque=0 , state=SongTaskState.FAIL)
                 self.song_queue.remove()
-                logger.info(f"{task.url} got fucking rejected")
+                logger.info(f"{task.url} got rejected")
                 continue
             if download_task_result == DownloadTaskResult.ERR:
                 is_reqeued = self.song_queue.reque_first()
                 if is_reqeued: 
                     task.state = SongTaskState.PENDING
-                    logger.info(f"{task.url} got fucking requed")
+                    logger.info(f"{task.url} got requed")
                 else:
                     task.state = SongTaskState.FAIL
                     removed_element = self.song_queue.remove()
-                    logger.info(f"{task.url} fucking failed")
+                    logger.info(f"{task.url} failed")
                     self.finished_jobs_queue.add_song(url=task.url, state=task.state)
 
             else:
                 removed_element = self.song_queue.remove()
-                logger.info(f"{task.url} fucking succeeded")
+                logger.info(f"{task.url} succeeded")
                 self.finished_jobs_queue.add_song(url=removed_element.url, state=SongTaskState.COMPLETED)
 
             await asyncio.sleep(randint(5,8))
