@@ -1,5 +1,6 @@
 from dataclasses import dataclass
 from enum import Enum, auto
+import urllib.parse as uparse
 
 class SongTaskState(Enum):
     PENDING = auto()
@@ -24,7 +25,10 @@ class SongQueue:
 
     def validate(self, url: str) -> bool:
         if type(url) == str:
-            return True
+            parse_result = uparse.urlparse(url=url)
+            print(parse_result)
+            if parse_result.netloc == "www.youtube.com" or parse_result.netloc == "music.youtube.com":
+                return True
         return False
 
     def add_song(self, url: str, reque: int = 0, state: SongTaskState = SongTaskState.PENDING) -> bool:

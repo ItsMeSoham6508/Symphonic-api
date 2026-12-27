@@ -607,3 +607,23 @@ new_path: supposedly: None
 [LOG: DEBUG]
 The new song: <db.models.Songs object at 0x11d2eb170>
 
+[12-26-2026: 05:53:57 PM]
+[LOG: INFO]
+lyrics written to BUGGIN
+
+[12-26-2026: 05:53:57 PM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[12-26-2026: 05:53:57 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'oC0BS7BVTvY', 'title': 'BUGGIN', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=oC0BS7BVTvY', 'album': 'BUGGIN', 'year': '2023', 'duration_secs': 154}
+
+[12-26-2026: 05:53:57 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/oC0BS7BVTvY/lyrics.lrc
+
+[12-26-2026: 05:53:57 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10cad5820>
+
