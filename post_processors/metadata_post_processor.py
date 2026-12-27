@@ -1,8 +1,11 @@
 from pathlib import Path
+from urllib.parse import urlparse
+from urllib.request import urlretrieve
+import requests
 from yt_dlp.postprocessor import PostProcessor
 from song_utils.song_downloader import SongDownloader
 from utils.logger import Logger
-from utils.util import write_to_file
+from utils.util import write_to_file, writeb_to_file
 
 class MetadataPostProcessor(PostProcessor):
     def __init__(self) -> None:
@@ -44,6 +47,17 @@ class MetadataPostProcessor(PostProcessor):
                     content=song_info,
                     is_json=True
                 )
+
+                thumbnail = song_info["thumbnail"]
+                info['thumbnail_path'] = None
+                if thumbnail:
+                    parse_result = urlparse(thumbnail)
+                    suffix = Path(parse_result.path).suffix
+                    thumbnail_filepath = base_path / f'image.{suffix.split(".")[-1]}'
+                    data = requests.get(thumbnail).content
+                    writeb_to_file(thumbnail_filepath, content=data)
+                    info['thumbnail_path'] = thumbnail_filepath
+
 
         except Exception as err:
             logger.error(f"Error: {err}")

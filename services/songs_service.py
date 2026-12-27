@@ -32,6 +32,7 @@ class SongsService(AppService):
             directory_path=song.directory_path,
             song_file_path=song.song_file_path,
             lyrics_file_path=song.lyrics_file_path,
+            img_file_path=song.img_file_path
         )
         self.db.add(db_song)
         self.db.commit()

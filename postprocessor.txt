@@ -627,3 +627,181 @@ new_path: supposedly: songs/oC0BS7BVTvY/lyrics.lrc
 [LOG: DEBUG]
 The new song: <db.models.Songs object at 0x10cad5820>
 
+[12-27-2026: 01:06:50 PM]
+[LOG: ERROR]
+Error: 'thumbnail'
+
+[12-27-2026: 01:06:50 PM]
+[LOG: ERROR]
+Error: 'pertinent_info'
+
+[12-27-2026: 01:08:33 PM]
+[LOG: ERROR]
+Error: 'pertinent_info'
+
+[12-27-2026: 01:11:41 PM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[12-27-2026: 01:11:41 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141, 'thumbnail': 'https://i.ytimg.com/vi/MRkOSkBbjSw/maxresdefault.jpg'}
+
+[12-27-2026: 01:11:41 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/MRkOSkBbjSw/lyrics.lrc
+
+[12-27-2026: 01:11:41 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x10d924f50>
+
+[12-27-2026: 01:16:57 PM]
+[LOG: INFO]
+lyrics written to 1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]
+
+[12-27-2026: 01:16:57 PM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[12-27-2026: 01:16:57 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141, 'thumbnail': 'https://i.ytimg.com/vi/MRkOSkBbjSw/maxresdefault.jpg'}
+
+[12-27-2026: 01:16:57 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/MRkOSkBbjSw/lyrics.lrc
+
+[12-27-2026: 01:16:57 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x113b857f0>
+
+[12-27-2026: 01:20:10 PM]
+[LOG: INFO]
+lyrics written to 1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]
+
+[12-27-2026: 01:20:10 PM]
+[LOG: ERROR]
+Error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+
+[12-27-2026: 01:20:10 PM]
+[LOG: INFO]
+new_path: supposedly: songs/MRkOSkBbjSw/1nonly - GRAILED (feat. Freddie Dredd).mp3
+
+[12-27-2026: 01:20:10 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'MRkOSkBbjSw', 'title': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=MRkOSkBbjSw', 'album': '1nonly - GRAILED (feat. Freddie Dredd) [Official Music Video]', 'year': '2025', 'duration_secs': 141, 'thumbnail': 'https://i.ytimg.com/vi/MRkOSkBbjSw/maxresdefault.jpg'}
+
+[12-27-2026: 01:20:10 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/MRkOSkBbjSw/lyrics.lrc
+
+[12-27-2026: 01:20:10 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11220c800>
+
+[12-27-2026: 01:22:26 PM]
+[LOG: INFO]
+lyrics written to BUGGIN
+
+[12-27-2026: 01:22:27 PM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[12-27-2026: 01:22:27 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'oC0BS7BVTvY', 'title': 'BUGGIN', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=oC0BS7BVTvY', 'album': 'BUGGIN', 'year': '2023', 'duration_secs': 154, 'thumbnail': 'https://i.ytimg.com/vi_webp/oC0BS7BVTvY/maxresdefault.webp'}
+
+[12-27-2026: 01:22:27 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/oC0BS7BVTvY/lyrics.lrc
+
+[12-27-2026: 01:22:27 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x122c30b00>
+
+[12-27-2026: 01:30:00 PM]
+[LOG: INFO]
+lyrics written to BUGGIN
+
+[12-27-2026: 01:30:00 PM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[12-27-2026: 01:30:00 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'oC0BS7BVTvY', 'title': 'BUGGIN', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=oC0BS7BVTvY', 'album': 'BUGGIN', 'year': '2023', 'duration_secs': 154, 'thumbnail': 'https://i.ytimg.com/vi_webp/oC0BS7BVTvY/maxresdefault.webp'}
+
+[12-27-2026: 01:30:00 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/oC0BS7BVTvY/lyrics.lrc
+
+[12-27-2026: 01:30:00 PM]
+[LOG: ERROR]
+Error: 1 validation error for SongBase
+img_file_path
+  Input should be a valid string [type=string_type, input_value=PosixPath('songs/oC0BS7BVTvY/image..webp'), input_type=PosixPath]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+
+[12-27-2026: 01:32:33 PM]
+[LOG: INFO]
+lyrics written to BUGGIN
+
+[12-27-2026: 01:32:33 PM]
+[LOG: INFO]
+new_path: supposedly: songs/oC0BS7BVTvY/BUGGIN.mp3
+
+[12-27-2026: 01:32:33 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'oC0BS7BVTvY', 'title': 'BUGGIN', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'WHO SHOT SCOTT', 'webpage_url': 'https://www.youtube.com/watch?v=oC0BS7BVTvY', 'album': 'BUGGIN', 'year': '2023', 'duration_secs': 154, 'thumbnail': 'https://i.ytimg.com/vi_webp/oC0BS7BVTvY/maxresdefault.webp'}
+
+[12-27-2026: 01:32:33 PM]
+[LOG: DEBUG]
+new_path: supposedly: songs/oC0BS7BVTvY/lyrics.lrc
+
+[12-27-2026: 01:32:33 PM]
+[LOG: ERROR]
+Error: 'thumnail_path'
+
+[12-27-2026: 01:33:26 PM]
+[LOG: INFO]
+new_path: supposedly: songs/W20U9lJyamQ/1nonly - TELL ME WHY (Official Music Video).mp3
+
+[12-27-2026: 01:33:26 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'W20U9lJyamQ', 'title': '1nonly - TELL ME WHY (Official Music Video)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=W20U9lJyamQ', 'album': '1nonly - TELL ME WHY (Official Music Video)', 'year': '2026', 'duration_secs': 145, 'thumbnail': 'https://i.ytimg.com/vi_webp/W20U9lJyamQ/maxresdefault.webp'}
+
+[12-27-2026: 01:33:26 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-27-2026: 01:33:26 PM]
+[LOG: DEBUG]
+thumbnail: songs/W20U9lJyamQ/image..webp
+
+[12-27-2026: 01:33:26 PM]
+[LOG: ERROR]
+Error: 1 validation error for SongBase
+img_file_path
+  Input should be a valid string [type=string_type, input_value=PosixPath('songs/W20U9lJyamQ/image..webp'), input_type=PosixPath]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+
+[12-27-2026: 01:35:44 PM]
+[LOG: INFO]
+new_path: supposedly: songs/W20U9lJyamQ/1nonly - TELL ME WHY (Official Music Video).mp3
+
+[12-27-2026: 01:35:44 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'W20U9lJyamQ', 'title': '1nonly - TELL ME WHY (Official Music Video)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': '1nonly', 'webpage_url': 'https://www.youtube.com/watch?v=W20U9lJyamQ', 'album': '1nonly - TELL ME WHY (Official Music Video)', 'year': '2026', 'duration_secs': 145, 'thumbnail': 'https://i.ytimg.com/vi_webp/W20U9lJyamQ/maxresdefault.webp'}
+
+[12-27-2026: 01:35:44 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-27-2026: 01:35:44 PM]
+[LOG: DEBUG]
+thumbnail: songs/W20U9lJyamQ/image.webp
+
+[12-27-2026: 01:35:44 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x1198a3c80>
+

@@ -1,3 +1,4 @@
+from math import inf
 from pathlib import Path
 from typing import override
 from yt_dlp.postprocessor import PostProcessor
@@ -26,6 +27,7 @@ class DBPostProcessor(PostProcessor):
             logger.info(f"new_path: supposedly: {info['new_path']}")
             logger.debug(f"new_path: supposedly: {song_info}")
             logger.debug(f"new_path: supposedly: {info['lyrics_filepath']}")
+            logger.debug(f"thumbnail: {info['thumbnail_path']}")
 
             insert_song = SongBase(
                 yt_id=song_info['id'],
@@ -36,7 +38,8 @@ class DBPostProcessor(PostProcessor):
                 release_year=int(song_info['year']),
                 lyrics_file_path=str(info['lyrics_filepath']),
                 song_file_path=str(new_path),
-                directory_path=str(new_path.parent)
+                directory_path=str(new_path.parent),
+                img_file_path=str(info['thumbnail_path'])
             )
 
             db = SessionLocal()

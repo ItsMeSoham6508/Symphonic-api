@@ -27,6 +27,7 @@ class SongBase(BaseModel):
     directory_path: str | None
     song_file_path: str | None
     lyrics_file_path: str | None
+    img_file_path: str | None
 
 class UpdateSongBase(BaseModel):
     update_id: int

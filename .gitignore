@@ -13,4 +13,5 @@ songs/*
 /.vscode
 .vscode
 .env
-
+/this.txt
+/im.txt

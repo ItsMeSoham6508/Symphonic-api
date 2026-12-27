@@ -33,13 +33,17 @@
 
 <body>
     <p id="songs-list"></p>
-    <audio id="audio-shi" src="http://127.0.0.1:8000/api/songs/test?song_id=9" controls></audio>
+    <audio id="audio-shi" src="" controls loop></audio>
     <button onclick="getSongs()">Get Songs</button>
     <form onsubmit="return false">
         <label for="songid">Id:</label>
         <input type="number" id="songid" name="songid" />
         <input type="submit" onclick="putSong()" />
     </form>
+
+    
 </body>
+
+
 
 </html>

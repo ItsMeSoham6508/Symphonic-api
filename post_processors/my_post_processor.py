@@ -17,4 +17,5 @@ class FilePostProcessor(PostProcessor):
         new_path = Path(self.dir) / info['id'] / song_name
         os.rename(filepath, new_path)
         info['new_path'] = new_path
+        
         return [], info

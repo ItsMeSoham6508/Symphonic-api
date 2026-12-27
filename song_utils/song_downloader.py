@@ -111,7 +111,8 @@ class SongDownloader:
                 "webpage_url": information['webpage_url'],
                 "album": album,
                 "year": upload_date[0:4],
-                "duration_secs": duration_secs
+                "duration_secs": duration_secs,
+                "thumbnail": information["thumbnail"]
             }
 
             return pertinent_info

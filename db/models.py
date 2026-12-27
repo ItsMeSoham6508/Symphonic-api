@@ -44,6 +44,7 @@ class Songs(Base):
     directory_path = Column(String)
     song_file_path = Column(String)
     lyrics_file_path = Column(String)
+    img_file_path = Column(String)
     playlists = relationship('Playlists', secondary='playlist_song_tenancy', back_populates='songs')
 
     def to_json(self, include_playlists=True):
@@ -58,6 +59,7 @@ class Songs(Base):
             "directory_path": self.directory_path,
             "song_file_path": self.song_file_path,
             "lyrics_file_path": self.lyrics_file_path,
+            "img_file_path": self.img_file_path,
             "playlists": [playlist.to_json(include_songs=False) for playlist in self.playlists]
             if include_playlists else []
         }
