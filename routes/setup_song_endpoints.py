@@ -63,6 +63,23 @@ async def stream_song_id(song_id: int):
         filename=song_path.name
     )
 
+@router.get('/image')
+async def get_image(song_id: int):
+    db = SessionLocal()
+    result = SongsService(db).get_song_by_id(song_id=song_id)
+    if result is None:
+        return {"data": "No song of this id exists"}
+
+    image_path = Path(result.img_file_path)
+
+    if not image_path:
+        return {"data": None}
+
+    return FileResponse(
+        path=image_path,
+        filename=image_path.name
+    )
+
 @router.get('/size')
 async def get_library_size():
     size = 0

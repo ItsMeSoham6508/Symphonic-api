@@ -28,11 +28,14 @@
         const audioBoxValue = document.getElementById('songid').value
         console.log("http://127.0.0.1:8000/api/songs/test?song_id=" + audioBoxValue)
         audioBox.src = "http://127.0.0.1:8000/api/songs/test?song_id=" + audioBoxValue
+        const imgBox = document.getElementById('img-shi')
+        imgBox.src = "http://127.0.0.1:8000/api/songs/image?song_id=" + audioBoxValue
     }
 </script>
 
 <body>
     <p id="songs-list"></p>
+    <br>
     <audio id="audio-shi" src="" controls loop></audio>
     <button onclick="getSongs()">Get Songs</button>
     <form onsubmit="return false">
@@ -40,6 +43,8 @@
         <input type="number" id="songid" name="songid" />
         <input type="submit" onclick="putSong()" />
     </form>
+    <br>
+    <img width="800" height="500" id="img-shi" src="" alt="">
 
     
 </body>
