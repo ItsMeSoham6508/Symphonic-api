@@ -21,6 +21,7 @@ class SongPipeline:
     async def run(self):
         while not self.song_queue.is_empty():
             task: SongTask = self.song_queue.peek()
+            logger = Logger('pipeline.txt')
             is_playlist = self.song_downloader.is_playlist(song_task=task)
 
             if is_playlist:
@@ -40,7 +41,6 @@ class SongPipeline:
             download_task = asyncio.create_task(self.download_job(song_task=task))
             download_task_result = await download_task
 
-            logger = Logger('pipeline.txt')
 
             if download_task_result is None:
                 self.song_queue.remove()

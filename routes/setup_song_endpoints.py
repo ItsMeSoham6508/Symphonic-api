@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from fastapi import APIRouter
 from fastapi.responses import FileResponse
@@ -61,3 +62,21 @@ async def stream_song_id(song_id: int):
         media_type=media_types.get(song_path.suffix.lower()),
         filename=song_path.name
     )
+
+@router.get('/size')
+async def get_library_size():
+    size = 0
+    for path, dirs, files in os.walk("songs"):
+        for f in files:
+            fp = os.path.join(path, f)
+            size += os.path.getsize(fp)
+
+    file_size_kb = size / 1024
+    file_size_mb = file_size_kb / 1024
+    file_size_gb = file_size_mb / 1024
+
+    return {
+        "KB": file_size_kb,
+        "MB": file_size_mb,
+        "GB": f"{file_size_gb:.2f} GB"
+    }

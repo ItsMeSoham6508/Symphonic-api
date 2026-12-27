@@ -1,7 +1,6 @@
-from math import log
+import shutil
 from urllib.parse import urlparse, parse_qs
 from sqlalchemy.orm import Session
-from yt_dlp import YoutubeDL
 from db.models import PlaylistSongTenancies, Playlists, Songs
 from services.services_classes import (
     AppService, 
@@ -147,9 +146,11 @@ class SongsService(AppService):
 
     def delete_song(self, delete_id: int):
         if (song := self.get_song_by_id(song_id=delete_id)) is not None:
+            folder = song.directory_path
             song.playlists.clear()
             self.db.delete(song)
             self.db.commit()
+            shutil.rmtree(folder)
             return song
         return None
 
