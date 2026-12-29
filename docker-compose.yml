@@ -14,12 +14,13 @@ services:
   symphonic:
     image: symphonic
     environment:
-      # PORT1:PORT2 PORT 2 is docker internal
       URL_DATABASE: postgresql+psycopg://postgres:password123@postgres:5432/postgres
     ports:
       - "8000:8000"
     # volumes:
     #   - songs:/app/songs
+
+  
     
 volumes:
   pgdata:

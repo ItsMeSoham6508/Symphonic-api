@@ -39,7 +39,6 @@ class SongDownloader:
                 return DownloadTaskResult.REJECTED
             return DownloadTaskResult.ERR
         except Exception as err:
-            print("diddy"+ err)
             return DownloadTaskResult.ERR
 
     def get_playlist_info(self, url: str) -> dict:
@@ -61,7 +60,7 @@ class SongDownloader:
                 }
                 return pertinent_info
         except Exception as err:
-            print(err)
+            # print(err)
             return {}
 
     def get_playlist_urls(self, url: str) -> list[str]:
@@ -73,7 +72,7 @@ class SongDownloader:
                     url_list.append(entry['original_url'])
             return url_list
         except Exception as err:
-            print(err)
+            # print(err)
             return []
 
     def is_playlist(self, song_task: SongTask) -> bool:
@@ -132,7 +131,7 @@ class SongDownloader:
             return pertinent_info
         
         except Exception as err:
-            print(err)
+            # print(err)
             return None
 
     def get_lyrics(self, infodict: dict):
