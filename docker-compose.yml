@@ -1,0 +1,15 @@
+name: symphonic-backend-stack
+
+services:
+  postgres:
+    image: postgres:17-trixie
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: password123
+    ports:
+      - "3004:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    
+volumes:
+  pgdata:
