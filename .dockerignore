@@ -1,0 +1,12 @@
+# songs/
+*.txt
+!requirements.txt
+*.json
+.env
+venv/
+__pycache__/
+.git/
+.vscode/
+.zed/
+.VSCodeCounter/
+main.py

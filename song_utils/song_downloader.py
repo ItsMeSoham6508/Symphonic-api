@@ -25,7 +25,8 @@ class SongDownloader:
             'paths': {
                 'home': self.output_dir
             },
-            'writethumbnail': True
+            'writethumbnail': True,
+            # 'cookiesfrombrowser': ('firefox')
         }
         self.ydl = YoutubeDL(self.opts)
 

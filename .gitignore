@@ -9,10 +9,11 @@ upload_endpoints.txt
 songs/*
 !songs/
 .DS_Store
-/docker-compose.yml
+# /docker-compose.yml
 /.vscode
 .vscode
-.env
-/this.txt
-/im.txt
+# .env
 *.txt
+/.zed
+test.html
+venv/

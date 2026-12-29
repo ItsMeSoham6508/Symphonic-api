@@ -1,11 +1,13 @@
-from math import inf
 from pathlib import Path
 from typing import override
+
 from yt_dlp.postprocessor import PostProcessor
+
 from db.database import SessionLocal
+from services import SongBase
 from services.songs_service import SongsService
 from utils.logger import Logger
-from services import SongBase
+
 
 def get_db():
     db = SessionLocal()

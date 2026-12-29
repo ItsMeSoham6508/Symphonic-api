@@ -1,10 +1,12 @@
 from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+
+from .setup_db_endpoints import router as db_router
 from .setup_song_endpoints import router as song_router
 from .setup_upload_endpoints import router as upload_router
 from .setup_ytdlp_endpoints import router as ytdlp_router
-from .setup_db_endpoints import router as db_router
-from fastapi.middleware.cors import CORSMiddleware
+
 
 def setup_all_endpoints(app: FastAPI) -> FastAPI:
     app.include_router(router=upload_router, prefix="/api/upload")
@@ -25,6 +27,10 @@ def setup_all_endpoints(app: FastAPI) -> FastAPI:
         allow_methods = ["*"],
         allow_headers = ["*"]
     )
+
+    @app.get("/")
+    async def root():
+        return {"data": "yup"}
 
     return app
 

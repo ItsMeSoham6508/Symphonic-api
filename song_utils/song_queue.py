@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from enum import Enum, auto
-import urllib.parse as uparse
+
 
 class SongTaskState(Enum):
     PENDING = auto()

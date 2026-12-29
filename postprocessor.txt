@@ -1325,3 +1325,87 @@ thumbnail: songs/fm9Q9ZlyiqU/image.webp
 [LOG: DEBUG]
 The new song: <db.models.Songs object at 0x10ca60170>
 
+[12-27-2026: 06:14:24 PM]
+[LOG: INFO]
+new_path: supposedly: songs/c7y2ziOBA1s/Kendrick Lamar - dodger blue (Official Audio).mp3
+
+[12-27-2026: 06:14:24 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'c7y2ziOBA1s', 'title': 'Kendrick Lamar - dodger blue (Official Audio)', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Kendrick Lamar', 'webpage_url': 'https://www.youtube.com/watch?v=c7y2ziOBA1s', 'album': 'Kendrick Lamar - dodger blue (Official Audio)', 'year': '2024', 'duration_secs': 131, 'thumbnail': 'https://i.ytimg.com/vi/c7y2ziOBA1s/maxresdefault.jpg'}
+
+[12-27-2026: 06:14:24 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-27-2026: 06:14:24 PM]
+[LOG: DEBUG]
+thumbnail: songs/c7y2ziOBA1s/image.jpg
+
+[12-27-2026: 06:14:24 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x110e93b30>
+
+[12-28-2026: 09:52:15 AM]
+[LOG: INFO]
+lyrics written to Style
+
+[12-28-2026: 09:52:15 AM]
+[LOG: INFO]
+new_path: supposedly: songs/hYt5NSjWKds/Style.mp3
+
+[12-28-2026: 09:52:15 AM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'hYt5NSjWKds', 'title': 'Style', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Taylor Swift', 'webpage_url': 'https://www.youtube.com/watch?v=hYt5NSjWKds', 'album': '1989', 'year': '2018', 'duration_secs': 231, 'thumbnail': 'https://i.ytimg.com/vi_webp/hYt5NSjWKds/maxresdefault.webp'}
+
+[12-28-2026: 09:52:15 AM]
+[LOG: DEBUG]
+new_path: supposedly: songs/hYt5NSjWKds/lyrics.lrc
+
+[12-28-2026: 09:52:15 AM]
+[LOG: DEBUG]
+thumbnail: songs/hYt5NSjWKds/image.webp
+
+[12-28-2026: 09:52:15 AM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x112cb30b0>
+
+[12-28-2026: 10:01:22 AM]
+[LOG: INFO]
+new_path: supposedly: songs/OwmaIJE949o/All Stations - Stop Spider-Man.mp3
+
+[12-28-2026: 10:01:22 AM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': 'OwmaIJE949o', 'title': 'All Stations - Stop Spider-Man', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': 'Daniel Pemberton - Topic', 'webpage_url': 'https://www.youtube.com/watch?v=OwmaIJE949o', 'album': 'Spider-Man: Across the Spider-Verse (Original Score)', 'year': '2023', 'duration_secs': 263, 'thumbnail': 'https://i.ytimg.com/vi_webp/OwmaIJE949o/maxresdefault.webp'}
+
+[12-28-2026: 10:01:22 AM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-28-2026: 10:01:22 AM]
+[LOG: DEBUG]
+thumbnail: songs/OwmaIJE949o/image.webp
+
+[12-28-2026: 10:01:22 AM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11338dd60>
+
+[12-28-2026: 05:01:21 PM]
+[LOG: INFO]
+new_path: supposedly: songs/_P8fTGzCRfA/BACKBONE.mp3
+
+[12-28-2026: 05:01:21 PM]
+[LOG: DEBUG]
+new_path: supposedly: {'id': '_P8fTGzCRfA', 'title': 'BACKBONE', 'formats_available': ['mp4', 'mp4', 'm4a', 'webm', 'webm', 'm4a', 'webm'], 'artist': "V94 MC's - Topic", 'webpage_url': 'https://www.youtube.com/watch?v=_P8fTGzCRfA', 'album': 'BACKBONE', 'year': '2026', 'duration_secs': 106, 'thumbnail': 'https://i.ytimg.com/vi_webp/_P8fTGzCRfA/maxresdefault.webp'}
+
+[12-28-2026: 05:01:21 PM]
+[LOG: DEBUG]
+new_path: supposedly: None
+
+[12-28-2026: 05:01:21 PM]
+[LOG: DEBUG]
+thumbnail: songs/_P8fTGzCRfA/image.webp
+
+[12-28-2026: 05:01:21 PM]
+[LOG: DEBUG]
+The new song: <db.models.Songs object at 0x11362f7a0>
+

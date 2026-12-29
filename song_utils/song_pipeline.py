@@ -1,10 +1,12 @@
 import asyncio
 from random import randint
+
 from db.database import SessionLocal
 from services.songs_service import SongsService
 from song_utils.song_downloader import DownloadTaskResult, SongDownloader
 from song_utils.song_queue import SongQueue, SongTask, SongTaskState
 from utils.logger import Logger
+
 
 class SongPipeline:
     def __init__(self, song_downloader: SongDownloader, song_queue: SongQueue):
@@ -70,7 +72,7 @@ class SongPipeline:
             await asyncio.sleep(randint(5,8))
 
         return {
-            "jobs": self.finished_jobs_queue
+            "status": self.return_status()
         }
 
     async def download_job(self, song_task):
@@ -111,3 +113,33 @@ class SongPipeline:
         else:
             for job in failed:
                 print(job)
+
+    def return_status(self):
+        copy_song_queue = self.finished_jobs_queue.copy()
+        successful: list[SongTask] = []
+        failed: list[SongTask] = []
+
+        while not copy_song_queue.is_empty():
+            task: SongTask = copy_song_queue.remove()
+            if task.state == SongTaskState.COMPLETED:
+                successful.append(task)
+            else:
+                failed.append(task)
+        status = "=======-SUMMARY OF JOBS-=======\n\n" +  "----Successful Jobs----\n"
+
+        if (len(successful) == 0):
+            status += "No successful jobs 😩\n"
+        else:
+            for job in successful:
+                status += str(job) + '\n\n'
+
+        status += '\n'
+
+        status += "----Failed Jobs----\n"
+        if (len(failed) == 0):
+            status += "No failed jobs 😊\n"
+        else:
+            for job in failed:
+                status += str(job) + '\n\n'
+        
+        return status
