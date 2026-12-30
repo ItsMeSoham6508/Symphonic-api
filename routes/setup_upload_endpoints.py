@@ -31,11 +31,11 @@ async def upload_single_file(file: UploadFile, db: db_dependency):
     
 
 @router.post('/upload-multiple')
-async def upload_multiple_file(files: list[UploadFile], db: db_dependency):
+async def upload_multiple_file(file: list[UploadFile], db: db_dependency):
     result = {}
-    for file in files:
-        res = await upload_single_file(file=file, db=db)
-        result[file.filename] = res
+    for f in file:
+        res = await upload_single_file(file=f, db=db)
+        result[f.filename] = res
 
     return result
 

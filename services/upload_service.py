@@ -3,12 +3,11 @@ from pathlib import Path
 import mutagen
 from fastapi import HTTPException, UploadFile
 from mutagen.id3 import ID3
-
-# from mutagen.mp3 import MP3
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
 from db import Songs
+from services import SongsService
 from services.services_classes import AppService, SongBase
 from utils import writeb_to_file
 
@@ -93,36 +92,39 @@ class UploadService(AppService):
                 case "mp3":
                     result = self.process_mp3(file=str(filepath), dir_path=dir_path)
 
-            if result:
-                insert_song = SongBase(
-                    yt_id=None,
-                    title=result.title if result.title else file.filename,
-                    artist=result.artist if result else "Unknown",
-                    webpage_url=None,
-                    album=result.album if result else "Unknown",
-                    release_year=result.release_year if result else None,
-                    directory_path=str(dir_path),
-                    song_file_path=str(filepath),
-                    lyrics_file_path=None,
-                    img_file_path=result.img_file_path if result.img_file_path else None
-                )
-                
+            insert_song = SongBase(
+                yt_id=None,
+                title=result.title if result.title else file.filename,
+                artist=result.artist if result else "Unknown",
+                webpage_url=None,
+                album=result.album if result else "Unknown",
+                release_year=result.release_year if result else None,
+                directory_path=str(dir_path),
+                song_file_path=str(filepath),
+                lyrics_file_path=None,
+                img_file_path=result.img_file_path if result.img_file_path else None
+            )
+            
+            db_insert_result = SongsService(self.db).create_song(insert_song)
             
             return {
                 "file": file.filename,
                 "completed": True,
-                "reason": f"{insert_song.model_dump_json()}" 
+                "reason": f"Inserted {file.filename} successfully!"
             }
 
     def process_mp3(self, file: Path, dir_path: Path) -> MetadataWrapper:
         metadata = MetadataWrapper()
         t = ID3(file)
-        if t:
-            year = int(str(t['TDRC'].text[0])) if t.getall('TDRC') != [] else None
-            metadata.release_year = year
-            metadata.title = str(t['TIT2'].text[0]) if t.getall('TIT2') else None
-            metadata.artist = t['TPE1'].text[0] if t.getall('TPE1') else None
-            metadata.album = t['TALB'].text[0] if t.getall('TALB') else None
+
+        if not t:
+            return metadata
+        
+        year = int(str(t['TDRC'].text[0])) if t.getall('TDRC') != [] else None
+        metadata.release_year = year
+        metadata.title = str(t['TIT2'].text[0]) if t.getall('TIT2') else None
+        metadata.artist = t['TPE1'].text[0] if t.getall('TPE1') else None
+        metadata.album = t['TALB'].text[0] if t.getall('TALB') else None
 
         pict = t.getall('APIC')
         
