@@ -25,6 +25,8 @@ Now the server and postgres client are up. Provided the defaults, your Symphonic
 # Trouble Shooting
 Read dev note: [Dev Note](https://github.com/ItsMeSoham6508/Symphonic-web-client/blob/main/src/lib/developers_note.md)
 
+MP3 files are the only ones supported for uploads as of right now.
+
 ## Disclaimer
 
 Symphonic is a self-hosted music management application intended for personal and lawful use. It does not provide, host, or distribute any copyrighted music. It does not host a centralized server or provide a music catalog.

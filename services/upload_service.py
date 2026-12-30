@@ -1,11 +1,10 @@
 from pathlib import Path
-from time import process_time
 
-import magic
 import mutagen
 from fastapi import HTTPException, UploadFile
-from mutagen.id3 import ID3, TIT2
-from mutagen.mp3 import MP3
+from mutagen.id3 import ID3
+
+# from mutagen.mp3 import MP3
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
@@ -29,9 +28,9 @@ class UploadService(AppService):
     def get_content_type(self, content_type: str, not_mtype: bool = False):
         acceptable_audio_types = {
             "mp3": "audio/mpeg",
-            "wav": "audio/wav",
-            "m4a": "audio/mp4",
-            "ogg": "audio/ogg",
+            # "wav": "audio/wav",
+            # "m4a": "audio/mp4",
+            # "ogg": "audio/ogg",
         }
 
         if not_mtype:
