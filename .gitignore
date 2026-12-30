@@ -17,3 +17,5 @@ songs/*
 /.zed
 test.html
 venv/
+
+test.*

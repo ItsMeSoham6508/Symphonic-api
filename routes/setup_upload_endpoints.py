@@ -46,12 +46,3 @@ async def upload_multiple_file(files: list[UploadFile], db: db_dependency):
 #     model = whisper.load_model("small")
 #     result = model.transcribe(file)
 #     return result
-
-def validate_file(file: UploadFile) -> bool:
-    logger = Logger('endpoints.txt')
-    try:
-        f = mt.File(file.file)
-        return f is not None
-    except mt.MutagenError as err:
-        logger.error(f"Error: {err}")
-        return False
