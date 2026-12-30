@@ -1,16 +1,19 @@
 import shutil
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import parse_qs, urlparse
+
 from sqlalchemy.orm import Session
-from db.models import PlaylistSongTenancies, Playlists, Songs
+
+from db.models import Playlists, PlaylistSongTenancies, Songs
 from services.services_classes import (
-    AppService, 
-    PlaylistBase, 
-    PlaylistSongTenancy, 
-    SongBase, 
-    UpdatePlaylistBase, 
-    UpdateSongBase
+    AppService,
+    PlaylistBase,
+    PlaylistSongTenancy,
+    SongBase,
+    UpdatePlaylistBase,
+    UpdateSongBase,
 )
 from utils.logger import Logger
+
 
 class SongsService(AppService):
     def __init__(self, db: Session):

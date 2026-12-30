@@ -18,7 +18,7 @@ class UpdatePlaylistBase(BaseModel):
     description: str
 
 class SongBase(BaseModel):
-    yt_id: str = "None"
+    yt_id: str | None
     title: str
     artist: str | None
     webpage_url: str | None
@@ -31,7 +31,7 @@ class SongBase(BaseModel):
 
 class UpdateSongBase(BaseModel):
     update_id: int
-    yt_id: str = "None"
+    yt_id: str | None
     title: str
     artist: str | None
     webpage_url: str | None

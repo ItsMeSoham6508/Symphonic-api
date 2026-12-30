@@ -1,10 +1,13 @@
 import asyncio
+
 from fastapi.routing import APIRouter
+from pydantic import BaseModel
+
 from song_utils import add_post_processors
 from song_utils.song_downloader import SongDownloader
 from song_utils.song_pipeline import SongPipeline
 from song_utils.song_queue import SongQueue, SongTask, SongTaskState
-from pydantic import BaseModel
+
 
 class UrlList(BaseModel):
     url_list: list[str]
