@@ -1,7 +1,9 @@
+import os
 from pathlib import Path
 from typing import override
+
 from yt_dlp.postprocessor import PostProcessor
-import os
+
 
 class FilePostProcessor(PostProcessor):
     def __init__(self, dir: str) -> None:
