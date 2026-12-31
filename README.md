@@ -1,5 +1,5 @@
 # Symphonic API
-HTTP server built with `fastapi`, `postgres`, and `docker`. Meant for integration with its frontend component, https://github.com/ItsMeSoham6508/Symphonic-web-client.
+HTTP music server built with `Fastapi`, `PostgreSQL`, and `Docker`. This API is meant to serve as the main backend for the web client https://github.com/ItsMeSoham6508/Symphonic-web-client/. However, it is extensible and available for developers to use as the backend of their own frontend components. For more information on how to interact with the API and integrate it into your own applications, see `DEV.md`
 
 # Installation (Beta)
 See `INSTALLATION.md`
