@@ -8,7 +8,6 @@ from sqlalchemy.orm import Session
 
 from db import SessionLocal
 from services.upload_service import UploadService
-from utils import Logger
 
 router = APIRouter()
 

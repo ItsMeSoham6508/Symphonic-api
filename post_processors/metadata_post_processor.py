@@ -15,7 +15,7 @@ class MetadataPostProcessor(PostProcessor):
         super().__init__(downloader=None)
 
     def run(self, info):
-        logger = Logger('postprocessor.txt')
+        # logger = Logger('postprocessor.txt')
         try:
             webpage_url = info['webpage_url']
             song_info = SongDownloader().get_song_info(url=webpage_url)
@@ -42,7 +42,7 @@ class MetadataPostProcessor(PostProcessor):
                         path=lyrics_filepath,
                         content=song_lyrics['syncedLyrics'],
                     )
-                    logger.info(f"lyrics written to {song_lyric_params['track_name']}")
+                    # logger.info(f"lyrics written to {song_lyric_params['track_name']}")
                     info['lyrics_filepath'] = lyrics_filepath
 
                 write_to_file(
@@ -63,6 +63,6 @@ class MetadataPostProcessor(PostProcessor):
 
 
         except Exception as err:
-            logger.error(f"Error: {err}")
+            print(err)
 
         return [], info

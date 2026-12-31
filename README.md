@@ -32,3 +32,18 @@ MP3 files are the only ones supported for uploads as of right now.
 Symphonic is a self-hosted music management application intended for personal and lawful use. It does not provide, host, or distribute any copyrighted music. It does not host a centralized server or provide a music catalog.
 
 Symphonic does not support or condone piracy or copyright infringement. Users are responsible for ensuring that they have the necessary rights and permissions to download, store, and access any content through this software.
+
+# Acknowledgements
+This project benefits from excellent open-source projects.
+
+| Open-source project | Description |
+| --- | --- |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Downloads media and retrieves track and playlist details. |
+| [FFmpeg](https://ffmpeg.org/) | Extracts audio and converts it to MP3. |
+| [Mutagen](https://mutagen.readthedocs.io/) | Reads audio tags such as title, artist, and album. |
+| [FastAPI](https://fastapi.tiangolo.com/) | Provides the API for uploads, streaming, and library management. |
+| [Uvicorn](https://www.uvicorn.org/) | Runs the FastAPI application and serves HTTP requests. |
+| [Pydantic](https://docs.pydantic.dev/) | Validates incoming song and playlist data. |
+| [PostgreSQL](https://www.postgresql.org/) | Stores song metadata and playlists. |
+| [SQLAlchemy](https://www.sqlalchemy.org/) | Maps Python objects to database tables and handles queries. |
+| [Psycopg](https://www.psycopg.org/) | Connects the Python backend to PostgreSQL. |

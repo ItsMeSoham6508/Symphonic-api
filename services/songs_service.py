@@ -85,7 +85,7 @@ class SongsService(AppService):
     #     return False
 
     def check_url_exists(self, url: str):
-        logger = Logger('custom.txt')
+        # logger = Logger('custom.txt')
         parse_result = urlparse(url=url)
         if not parse_result:
             return True
@@ -95,17 +95,17 @@ class SongsService(AppService):
             v_param = parse_qs(parse_result.query)['v'][0]
             result = self.db.query(Songs).filter(Songs.yt_id == v_param).all()
             
-            logger.info(f"{result}, vparam={v_param}")
+            # logger.info(f"{result}, vparam={v_param}")
             if result is None or result == []:
                 return False
         except KeyError as err:
-            logger.error(f"KeyError: {err}")
+            print(err)
             return True
         except Exception as err:
-            logger.error(f"Error: {err}" + str(type(err).__name__)) 
+            print(err)
             return True
 
-        logger.info(f"{url} exists in db alr")
+        # logger.info(f"{url} exists in db alr")
         return True
 
     def get_playsong_association(self, association: PlaylistSongTenancy):

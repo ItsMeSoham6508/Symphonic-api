@@ -6,7 +6,6 @@ from yt_dlp.postprocessor import PostProcessor
 from db.database import SessionLocal
 from services import SongBase
 from services.songs_service import SongsService
-from utils.logger import Logger
 
 
 def get_db():
@@ -22,14 +21,9 @@ class DBPostProcessor(PostProcessor):
 
     @override
     def run(self, info) -> tuple[dict]:
-        logger = Logger('postprocessor.txt')
         try:
             new_path = Path(info["new_path"])
             song_info = info['pertinent_info']
-            logger.info(f"new_path: supposedly: {info['new_path']}")
-            logger.debug(f"new_path: supposedly: {song_info}")
-            logger.debug(f"new_path: supposedly: {info['lyrics_filepath']}")
-            logger.debug(f"thumbnail: {info['thumbnail_path']}")
 
             insert_song = SongBase(
                 yt_id=song_info['id'],
@@ -47,8 +41,7 @@ class DBPostProcessor(PostProcessor):
             db = SessionLocal()
             created_song = SongsService(db).create_song(song=insert_song)
 
-            logger.debug(f"The new song: {created_song}")
         except Exception as err:
-            logger.error(f"Error: {err}" + str(type(err).__name__))
+            print(err)
 
         return [], info

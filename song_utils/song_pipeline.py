@@ -23,7 +23,7 @@ class SongPipeline:
     async def run(self):
         while not self.song_queue.is_empty():
             task: SongTask = self.song_queue.peek()
-            logger = Logger('pipeline.txt')
+            # logger = Logger('pipeline.txt')
             is_playlist = self.song_downloader.is_playlist(song_task=task)
 
             if is_playlist:
@@ -36,7 +36,7 @@ class SongPipeline:
             if url_exists:
                 removed = self.song_queue.remove()
                 self.finished_jobs_queue.add_song(url=removed.url, reque=removed.reque, state=SongTaskState.FAIL)
-                logger.info(f"{task.url} exists")
+                # logger.info(f"{task.url} exists")
                 continue
 
             task.state = SongTaskState.IN_PROGRESS
@@ -51,22 +51,22 @@ class SongPipeline:
             if download_task_result == DownloadTaskResult.REJECTED:
                 self.finished_jobs_queue.add_song(url=task.url, reque=0 , state=SongTaskState.FAIL)
                 self.song_queue.remove()
-                logger.info(f"{task.url} got rejected")
+                # logger.info(f"{task.url} got rejected")
                 continue
             if download_task_result == DownloadTaskResult.ERR:
                 is_reqeued = self.song_queue.reque_first()
                 if is_reqeued: 
                     task.state = SongTaskState.PENDING
-                    logger.info(f"{task.url} got requed")
+                    # logger.info(f"{task.url} got requed")
                 else:
                     task.state = SongTaskState.FAIL
                     removed_element = self.song_queue.remove()
-                    logger.info(f"{task.url} failed")
+                    # logger.info(f"{task.url} failed")
                     self.finished_jobs_queue.add_song(url=task.url, state=task.state)
 
             else:
                 removed_element = self.song_queue.remove()
-                logger.info(f"{task.url} succeeded")
+                # logger.info(f"{task.url} succeeded")
                 self.finished_jobs_queue.add_song(url=removed_element.url, state=SongTaskState.COMPLETED)
 
             await asyncio.sleep(randint(5,8))
